@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "system_id": "CPI-RCMO",
+      "customer_id": "RCMO",
+      "sap_sid": "RO2",
+      "system_kind": "CPI",
+      "display_name": "SAP CPI (RCMO)",
+      "parent": "",
+      "connected": true
+    },
+    {
+      "system_id": "APIM-RCMO",
+      "customer_id": "RCMO",
+      "sap_sid": "CPI",
+      "system_kind": "APIM",
+      "display_name": "SAP APIM (RCMO)",
+      "parent": "CPI-RCMO",
+      "connected": true
+    },
+    {
+      "system_id": "AEM-RCMO",
+      "customer_id": "RCMO",
+      "sap_sid": "CPI",
+      "system_kind": "AEM",
+      "display_name": "SAP AEM (RCMO)",
+      "parent": "CPI-RCMO",
+      "connected": false
+    },
+    {
+      "system_id": "PIPO-RCMO",
+      "customer_id": "RCMO",
+      "sap_sid": "RO2",
+      "system_kind": "PIPO",
+      "display_name": "SAP PI/PO (RCMO)",
+      "parent": "",
+      "connected": true
+    },
+    {
+      "system_id": "S4-RCMO",
+      "customer_id": "RCMO",
+      "sap_sid": "RO2",
+      "system_kind": "S4",
+      "display_name": "S/4HANA (RCMO)",
+      "parent": "",
+      "connected": true
+    }
+  ]
+}

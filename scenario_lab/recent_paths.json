@@ -1,0 +1,10 @@
+{
+  "paths": [
+    "C:\\CPIView\\input\\47f506eatrial\\47f506eatrial.db",
+    "./mpl_store/mpl_07_2026.json",
+    "C:\\CPIView\\input\\rcg-rcc-sandbox\\rcg-rcc-sandbox.db",
+    "C:\\CPIView\\input\\8de72ba4trial\\8de72ba4trial.db",
+    "tests/fixtures/cpi/mpl_sample.json",
+    "tests/fixtures/cpi/mpl_sample_2.json"
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "candidates": [
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "c3afe49cb9eb55b73d2f000169f2e09a312db5442c1c25cfde487459bc0734b7",
+      "interface_name": "IFLOW_CUSTOMER_SYNC",
+      "interface_id": "",
+      "exception_class": "HTTP404",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-06-26T09:03:27.005018+00:00"
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "dc407f3484e9e27a15da44ead3dd929ff47c127fc71f9df234a7f4375eb0f0ea",
+      "interface_name": "IFLOW_CUSTOMER_SYNC",
+      "interface_id": "",
+      "exception_class": "HTTP404",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-06-26T09:03:27.017908+00:00"
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "315397905e9d3e5c753b7d3e3b3e1dc1f25888374c0d18732234160063018b04",
+      "interface_name": "IFLOW_ORDER_OUT",
+      "interface_id": "",
+      "exception_class": "HTTP401",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-06-26T09:03:27.028250+00:00"
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "eb6240cb577144ff27e9b8f4c0fd018eaf0001ae6ad39d55bc5cba35f10288fd",
+      "interface_name": "IFLOW_CUSTOMER_SYNC",
+      "interface_id": "",
+      "exception_class": "SAXParseException",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-06-26T09:03:27.038762+00:00"
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "391a44c62412e7111ec3f52cf7253c06d1d79255c22a52a4948387fe3a7fff03",
+      "interface_name": "IFLOW_CUSTOMER_SYNC",
+      "interface_id": "",
+      "exception_class": "",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.177411+00:00",
+      "family": "CPI_HTTP_404",
+      "count": 10,
+      "sources": [
+        "runs"
+      ],
+      "last_seen": "2026-04-06T19:50:02",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "4f9cd1a280ade2978789b28ccd7a6de367c7a5fb151b8881132b7884938f327d",
+      "interface_name": "IFLOW_ORDER_OUT",
+      "interface_id": "",
+      "exception_class": "",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.195977+00:00",
+      "family": "CPI_HTTP_401",
+      "count": 5,
+      "sources": [
+        "runs"
+      ],
+      "last_seen": "2026-04-08T08:12:04",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "c483a5bc6a7328b709678c53391e0723d69e78e2abe1e14fe61e2f1d596f2784",
+      "interface_name": "IFLOW_CUSTOMER_SYNC",
+      "interface_id": "",
+      "exception_class": "SAXPARSEEXCEPTION",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.208802+00:00",
+      "family": "CPI_SAXPARSEEXCEPTION",
+      "count": 5,
+      "sources": [
+        "runs"
+      ],
+      "last_seen": "2026-04-06T20:01:11",
+      "already_documented": true
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "e61a2dcb97e5ad5578a42a75df0e3105a15434b0b6fd0dd23dd897f0e712fdea",
+      "interface_name": "IR10_IF08_Base64_Embed_PDF_and_Image_in_Plain_XML",
+      "interface_id": "",
+      "exception_class": "",
+      "priority": "P3",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.221476+00:00",
+      "family": "CPI_HTTP_400",
+      "count": 22,
+      "sources": [
+        "archive"
+      ],
+      "last_seen": "/Date(1784306689152)/",
+      "inventory_ref": "IR10_IF08_BASE64_EMBED_PDF_AND_IMAGE_IN_PLAIN_XML",
+      "inventory_doc": "DOC_RCMO_CPI_IR10_IF08_BASE64_EMBED_PDF_AND_IMAGE_IN_PLAIN_XML_P3_v1.md",
+      "inventory_run": "INV-001-20260709",
+      "source_system": "Sender",
+      "target_system": "Image",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "0944cce89dde53d7eb04d32c73d4d3e88c93c72095aadc4968966983b00510b8",
+      "interface_name": "IR10_IF11_Data_Conversion_Encoding_Decoding",
+      "interface_id": "",
+      "exception_class": "HTTPRESPONSEEXCEPTION",
+      "priority": "P4",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.244891+00:00",
+      "family": "CPI_HTTPRESPONSEEXCEPTION",
+      "count": 15,
+      "sources": [
+        "archive"
+      ],
+      "last_seen": "/Date(1784280140986)/",
+      "inventory_ref": "IR10_IF11_DATA_CONVERSION_ENCODING_DECODING",
+      "inventory_doc": "DOC_RCMO_CPI_IR10_IF11_DATA_CONVERSION_ENCODING_DECODING_P3_v1.md",
+      "inventory_run": "INV-001-20260709",
+      "source_system": "Postman",
+      "target_system": "Rebex",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "fc22b8ff2f0a9ddc944d41db7f22ae8fe6f7788a2df0d4b6074e4fee43340613",
+      "interface_name": "IR10_IF08_Base64_Embed_PDF_and_Image_in_Plain_XML",
+      "interface_id": "",
+      "exception_class": "",
+      "priority": "P4",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.256409+00:00",
+      "family": "CPI_HTTP_302",
+      "count": 13,
+      "sources": [
+        "archive"
+      ],
+      "last_seen": "/Date(1784280375422)/",
+      "inventory_ref": "IR10_IF08_BASE64_EMBED_PDF_AND_IMAGE_IN_PLAIN_XML",
+      "inventory_doc": "DOC_RCMO_CPI_IR10_IF08_BASE64_EMBED_PDF_AND_IMAGE_IN_PLAIN_XML_P3_v1.md",
+      "inventory_run": "INV-001-20260709",
+      "source_system": "Sender",
+      "target_system": "Image",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "e0470d84de9567afcfd8305c7eaa425f49e31d2a10d4b816e51f36af2968a940",
+      "interface_name": "IR10_IF25_Base64_use_Groovy_Embed_PDF_and_Image_in_XML_and_JSON_copy",
+      "interface_id": "",
+      "exception_class": "",
+      "priority": "P4",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.267576+00:00",
+      "family": "CPI_HTTP_302",
+      "count": 11,
+      "sources": [
+        "archive"
+      ],
+      "last_seen": "/Date(1784306885816)/",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "7aff4a6ee4a74bc33fdfac2c59584497b71b1b45eee93974272f6ab825b5327d",
+      "interface_name": "IR10_IF25_Base64_use_Groovy_Embed_PDF_and_Image_in_XML_and_JSON_copy",
+      "interface_id": "",
+      "exception_class": "",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.280564+00:00",
+      "family": "CPI_HTTP_429",
+      "count": 6,
+      "sources": [
+        "archive"
+      ],
+      "last_seen": "/Date(1784238854779)/",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "5dc296bcdba46e57b84bf79b7247e3d57bc7d73501426be122566538b41260fd",
+      "interface_name": "IR10_IF10_Base64_Groovy_Mapping_Decode_Bytes_to_Property_and_Body",
+      "interface_id": "",
+      "exception_class": "HTTPRESPONSEEXCEPTION",
+      "priority": "P4",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.293838+00:00",
+      "family": "CPI_HTTPRESPONSEEXCEPTION",
+      "count": 13,
+      "sources": [
+        "archive"
+      ],
+      "last_seen": "/Date(1784306988593)/",
+      "inventory_ref": "IR10_IF10_BASE64_GROOVY_MAPPING_DECODE_BYTES_TO_PROPERTY_AND_BODY",
+      "inventory_doc": "DOC_RCMO_CPI_IR10_IF10_BASE64_GROOVY_MAPPING_DECODE_BYTES_TO_PROPERTY_AND_BODY_P3_v1.md",
+      "inventory_run": "INV-001-20260709",
+      "source_system": "Sender",
+      "target_system": "",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "8f98e52a5bd1aa043af0bc01baeaf1428e46b919ea33d155ffcb3e416814cda7",
+      "interface_name": "IR10_IF08_Base64_Embed_PDF_and_Image_in_Plain_XML",
+      "interface_id": "",
+      "exception_class": "",
+      "priority": "P2",
+      "status": "queued_for_generation",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-17T02:09:40.306048+00:00",
+      "family": "CPI_HTTP_429",
+      "count": 8,
+      "sources": [
+        "archive"
+      ],
+      "last_seen": "/Date(1784307058420)/",
+      "inventory_ref": "IR10_IF08_BASE64_EMBED_PDF_AND_IMAGE_IN_PLAIN_XML",
+      "inventory_doc": "DOC_RCMO_CPI_IR10_IF08_BASE64_EMBED_PDF_AND_IMAGE_IN_PLAIN_XML_P3_v1.md",
+      "inventory_run": "INV-001-20260709",
+      "source_system": "Sender",
+      "target_system": "Image",
+      "already_documented": false
+    },
+    {
+      "system_id": "CPI-RCMO",
+      "error_signature": "9751c83a3c6f808d53b16b328ed9ebfbe94a64eb5f2079adcd56b70a15f5af8f",
+      "interface_name": "IR10_IF08_Base64_Embed_PDF_and_Image_in_Plain_XML",
+      "interface_id": "",
+      "exception_class": "",
+      "priority": "P2",
+      "status": "new",
+      "kb_document_id": "",
+      "rb_document_id": "",
+      "created_at": "2026-07-18T23:21:08.447500+00:00",
+      "family": "CPI_HTTP_404",
+      "count": 2,
+      "sources": [
+        "archive"
+      ],
+      "last_seen": "/Date(1784306752294)/",
+      "inventory_ref": "IR10_IF08_BASE64_EMBED_PDF_AND_IMAGE_IN_PLAIN_XML",
+      "inventory_doc": "DOC_RCMO_CPI_IR10_IF08_BASE64_EMBED_PDF_AND_IMAGE_IN_PLAIN_XML_P3_v1.md",
+      "inventory_run": "INV-001-20260709",
+      "source_system": "Sender",
+      "target_system": "Image",
+      "already_documented": false
+    }
+  ]
+}
