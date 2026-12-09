@@ -1,0 +1,13 @@
+{
+  "system": "pipo",
+  "generated_at": "2026-07-17T22:51:25Z",
+  "target_dir": "inventory\\pipo",
+  "counts": {
+    "interfaces": 0
+  },
+  "files": [
+    "inventory\\pipo\\esr_interfaces.json"
+  ],
+  "secret_handling": "credentials read from .env only; never written to inventory files",
+  "content": "metadata + configurations only (no raw artifact bytes)"
+}

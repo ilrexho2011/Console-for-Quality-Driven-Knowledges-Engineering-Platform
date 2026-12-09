@@ -1,0 +1,17 @@
+{
+  "system": "cpi",
+  "generated_at": "2026-07-17T22:57:15Z",
+  "target_dir": "inventory\\cpi",
+  "counts": {
+    "packages": 47,
+    "iflows": 319,
+    "configured_artifacts": 319
+  },
+  "files": [
+    "inventory\\cpi\\integration_packages.json",
+    "inventory\\cpi\\integration_designtime_artifacts.json",
+    "inventory\\cpi\\artifact_configurations.json"
+  ],
+  "secret_handling": "credentials read from .env only; never written to inventory files",
+  "content": "metadata + configurations only (no raw artifact bytes)"
+}

@@ -1,0 +1,3574 @@
+[
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/$value"
+    },
+    "Id": "FIRST",
+    "Name": "01 - Configurations in Cloud Integration",
+    "ResourceId": "ffd6217ea069451581be62d95e4f6c93",
+    "Description": "<p></p>",
+    "ShortText": "Getting Started with Configurations in SAP CI",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782914799971",
+    "ModifiedDate": "1782914799986",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FIRST')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/$value"
+    },
+    "Id": "Hello",
+    "Name": "02 - Use of Content Modifier",
+    "ResourceId": "eeafa32470c4406185492203e783e36b",
+    "Description": "<p></p>",
+    "ShortText": "Basic Transformation - Content Modifier",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782914811044",
+    "ModifiedDate": "1782914811058",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Hello')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/$value"
+    },
+    "Id": "HTTP",
+    "Name": "03 - Practice with HTTP Adapter",
+    "ResourceId": "2765c9f163304b5c94fd43fc2ac02566",
+    "Description": "<p></p>",
+    "ShortText": "Basic Knowledge with Adapters - HTTP",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782915102098",
+    "ModifiedDate": "1782915102112",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('HTTP')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/$value"
+    },
+    "Id": "Soap",
+    "Name": "04 - Practice with SOAP Adapter",
+    "ResourceId": "0179de952ffe44fba4e4b3bcb8a55363",
+    "Description": "<p></p>",
+    "ShortText": "Basic Adapter - SOAP",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782915106845",
+    "ModifiedDate": "1782915106858",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Soap')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/$value"
+    },
+    "Id": "OData",
+    "Name": "05 - Practice with OData Adapter",
+    "ResourceId": "5200eff027be4c6b87746b9f78a40faa",
+    "Description": "<p></p>",
+    "ShortText": "Basic Adapter - OData",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782915111233",
+    "ModifiedDate": "1782915111247",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OData')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/$value"
+    },
+    "Id": "06PracticewithSFTPAdapter",
+    "Name": "06 - Practice with SFTP Adapter",
+    "ResourceId": "516d135ec1024b079b01287a769ab49d",
+    "Description": "<p></p>",
+    "ShortText": "Basic knowledge about SFTP Adapter",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782915116089",
+    "ModifiedDate": "1782915116103",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('06PracticewithSFTPAdapter')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/$value"
+    },
+    "Id": "Router",
+    "Name": "07 - Message Routing - Routers",
+    "ResourceId": "8fc1457f3d294f8795ab32915c134f63",
+    "Description": "<p></p>",
+    "ShortText": "Basic Routing - Router",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782915121208",
+    "ModifiedDate": "1782915121220",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Router')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/$value"
+    },
+    "Id": "BasicRoutingGeneralSplitterandIteratingSplitter",
+    "Name": "08 - Message Routing - Splitters",
+    "ResourceId": "3c1775397f35462cbf8c7c19e016d18a",
+    "Description": "<p></p>",
+    "ShortText": "Basic Routing - General Splitter and Iterating Splitter",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782915134017",
+    "ModifiedDate": "1782915134030",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingGeneralSplitterandIteratingSplitter')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/$value"
+    },
+    "Id": "BasicRoutingMulticast",
+    "Name": "09 - Message Routing - Multicasting",
+    "ResourceId": "0a3591efa52c46eda5a70b7d0c1516b3",
+    "Description": "<p></p>",
+    "ShortText": "Basic Routing - Multicast",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782915127170",
+    "ModifiedDate": "1782915127187",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicRoutingMulticast')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/$value"
+    },
+    "Id": "Converter",
+    "Name": "10 - Message Converters Encoding and Decoding",
+    "ResourceId": "251e5e675eca462f87acb8ceff957e7b",
+    "Description": "<p></p>",
+    "ShortText": "Basic Transformation - Converter, Encoder and Decoder",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782915141854",
+    "ModifiedDate": "1782915141867",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Converter')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/$value"
+    },
+    "Id": "BasicMessageMappingFundamentalsStepbyStep",
+    "Name": "11 - Message Mapping - Basic Concepts",
+    "ResourceId": "3b65956b063644e6a12b922c6c28442a",
+    "Description": "<p></p>",
+    "ShortText": "Basic Message Mapping - Fundamentals (Step-by-Step)",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921506686",
+    "ModifiedDate": "1782921506697",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('BasicMessageMappingFundamentalsStepbyStep')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/$value"
+    },
+    "Id": "12MessageMappingAdvancedConcepts",
+    "Name": "12 - Message Mapping - Advanced Concepts",
+    "ResourceId": "8c6b0fe5839244f986fafcb9470d26a4",
+    "Description": "<p></p>",
+    "ShortText": "Message Mapping - Advanced Concepts",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921517989",
+    "ModifiedDate": "1782921517999",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('12MessageMappingAdvancedConcepts')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/$value"
+    },
+    "Id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "Name": "13 - Message Transformations with Groovy - XSLT & Enriching",
+    "ResourceId": "79ce6347b4a847ca8ac07d046d1b18c9",
+    "Description": "<p></p>",
+    "ShortText": "Other Transformations Groovy Encoding Decoding Mess Enricher",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921525067",
+    "ModifiedDate": "1782921525079",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OtherTransformationsGroovyEncodingDecodingMessEnricher')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/$value"
+    },
+    "Id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "Name": "14 - Managing plugins and use Zip and Unzip Steps",
+    "ResourceId": "4d080a43a87b4413b00010a197291204",
+    "Description": "<p></p>",
+    "ShortText": "Managing plugins, sharing messages into smaller parts and reuniting them",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921531874",
+    "ModifiedDate": "1782921531887",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('22Managingpluginssharingmessagesintosmallerpartsandreunitingthem')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/$value"
+    },
+    "Id": "ConnectorsinCloudIntegration",
+    "Name": "15 - Connectors in Cloud Integration",
+    "ResourceId": "cad55dd843b545beac70739d456111e7",
+    "Description": "<p></p>",
+    "ShortText": "Connectors in Cloud Integration",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921542342",
+    "ModifiedDate": "1782921542354",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ConnectorsinCloudIntegration')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/$value"
+    },
+    "Id": "VariablesandExceptionHandlinginSAPCPI",
+    "Name": "16 - Variables and Exception Handling in SAP CPI",
+    "ResourceId": "4c3f9fd7759a4d309b325c35b7a8eeee",
+    "Description": "<p></p>",
+    "ShortText": "Variables and Exception Handling in SAP CPI",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921553200",
+    "ModifiedDate": "1782921553212",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('VariablesandExceptionHandlinginSAPCPI')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/$value"
+    },
+    "Id": "SecurityEncryptionandDigitalSignature",
+    "Name": "17 - Security Encryption and Digital Signature",
+    "ResourceId": "1b81be4d06e64ada8ff730f937442886",
+    "Description": "<p></p>",
+    "ShortText": "Security Encryption and Digital Signature",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921565152",
+    "ModifiedDate": "1782921565162",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SecurityEncryptionandDigitalSignature')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/$value"
+    },
+    "Id": "Asetofdifferentexercises",
+    "Name": "18 - A set of different exercises",
+    "ResourceId": "24a7556ea25048edb0bff7b3804d6f15",
+    "Description": "<p></p>",
+    "ShortText": "A set of different exercises",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921781632",
+    "ModifiedDate": "1782921781643",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('Asetofdifferentexercises')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/$value"
+    },
+    "Id": "IntermediateTransformationsContentEnricher",
+    "Name": "19 - Advanced - Content Enricher & Persistence - Data Store",
+    "ResourceId": "e5b7189c30314632ab03eb39a04477bb",
+    "Description": "<p></p>",
+    "ShortText": "Advanced Transformations - Content Enricher - Persistence - Data Store",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921790131",
+    "ModifiedDate": "1782921790142",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('IntermediateTransformationsContentEnricher')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/$value"
+    },
+    "Id": "20ComplexProjects",
+    "Name": "20 - Complex Projects",
+    "ResourceId": "889e40a340514073907bdbba8ef08072",
+    "Description": "<p></p>",
+    "ShortText": "20 - Complex Projects",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921802621",
+    "ModifiedDate": "1782921802633",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('20ComplexProjects')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/$value"
+    },
+    "Id": "AlbsaleSalesManagement",
+    "Name": "21 - Albsale Sales Management",
+    "ResourceId": "b1520dbad5484d9d9e8de47f75beb96c",
+    "Description": "<p></p>",
+    "ShortText": "Albsale Sales Management",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921821543",
+    "ModifiedDate": "1782921821554",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AlbsaleSalesManagement')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/$value"
+    },
+    "Id": "EliteAcademyExamautomation",
+    "Name": "22 - Elite Academy Exam automation",
+    "ResourceId": "988935045274409aa10b1372b98bfc0e",
+    "Description": "<p></p>",
+    "ShortText": "Elite Academy Exam automation",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921832656",
+    "ModifiedDate": "1782921832657",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('EliteAcademyExamautomation')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/$value"
+    },
+    "Id": "ExploreAPIM",
+    "Name": "23 - Explore APIM",
+    "ResourceId": "0e4479c934fd4dc5a9fd1ee505ac9f30",
+    "Description": "<p></p>",
+    "ShortText": "Explore APIM",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782921844996",
+    "ModifiedDate": "1782921845007",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('ExploreAPIM')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/$value"
+    },
+    "Id": "24BigMarketS4Migration",
+    "Name": "24 - Big Market S4 Migration & Implementation",
+    "ResourceId": "604ce5d5bc124a2caa25bc8167c3f8af",
+    "Description": "<p></p>",
+    "ShortText": "Collection of Big Market Data Migration towards & Implementation in S4/Hana",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782922287503",
+    "ModifiedDate": "1783927145398",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('24BigMarketS4Migration')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/$value"
+    },
+    "Id": "CPIAIProjectUseCases",
+    "Name": "26 - CPI AI Project Use Cases",
+    "ResourceId": "30091c846cea4a2c912e4b6c3c64155d",
+    "Description": "<p></p>",
+    "ShortText": "“Intelligent Error Classification” flow in CPI where the integration automatically identifies the type of error and suggests corrective actions.",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782922299906",
+    "ModifiedDate": "1782922299907",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('CPIAIProjectUseCases')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/$value"
+    },
+    "Id": "FootballOData",
+    "Name": "27_Football_OData_V4_Service",
+    "ResourceId": "22194213afb44827a6eeaaaccb30bbc7",
+    "Description": "<p></p>",
+    "ShortText": "My Football OData Service",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782922305920",
+    "ModifiedDate": "1782922305934",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('FootballOData')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/$value"
+    },
+    "Id": "28RO2MigrationPackage",
+    "Name": "28 - RO2 Migration Package",
+    "ResourceId": "01fa281b7d644a92acf068ed1e97ab0a",
+    "Description": "<p></p>",
+    "ShortText": "Migration package to deploy and monitor migration of SAP PI/PO artifacts to SAP Cloud Integration",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782922313570",
+    "ModifiedDate": "1782922313584",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('28RO2MigrationPackage')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/$value"
+    },
+    "Id": "29QDKEPDataStoreQueueMiniLab",
+    "Name": "29 - QDKEP_DataStore_Queue_Mini_Lab",
+    "ResourceId": "1bebc82dbfdf4bc59cf47eb5e81e0562",
+    "Description": "<p></p>",
+    "ShortText": "DataStore vs JMS Queue Mini-Lab",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782922321251",
+    "ModifiedDate": "1782922321265",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('29QDKEPDataStoreQueueMiniLab')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/$value"
+    },
+    "Id": "30PractisingEventMesh",
+    "Name": "30 - Practising Advanced Event Mesh",
+    "ResourceId": "911ee6bf6959456ead6fa38e3c2f930d",
+    "Description": "<p></p>",
+    "ShortText": "Package for practising Advanced Event Mesh",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782922327655",
+    "ModifiedDate": "1783514052617",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('30PractisingEventMesh')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/$value"
+    },
+    "Id": "31IntermediateAdapterIDOC",
+    "Name": "31 - Intermediate Adapter - IDOC",
+    "ResourceId": "528cc43666c9425f8efe1c19d0db73ad",
+    "Description": "<p></p>",
+    "ShortText": "31 - Intermediate Adapter - IDOC (Inbound and Outbound IDOC communication",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1782990088486",
+    "ModifiedDate": "1782990088495",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('31IntermediateAdapterIDOC')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/$value"
+    },
+    "Id": "32IntermediateAdapterJMS",
+    "Name": "32 - Intermediate Adapter - JMS",
+    "ResourceId": "c646120b410f4132833b59f8cf2be395",
+    "Description": "<p></p>",
+    "ShortText": "Send & get message to JMS queue. Generic pipeline concept using JMS queue to implement asynchronous messaging with Retry mechanism.",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783068802178",
+    "ModifiedDate": "1783069619768",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('32IntermediateAdapterJMS')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/$value"
+    },
+    "Id": "JMSPipeline",
+    "Name": "33 - Use of Generic JMS Pipeline",
+    "ResourceId": "d98294e2b579415bb777c3a5725fa70f",
+    "Description": "<p></p>",
+    "ShortText": "Use of Generic JMS Pipeline",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783086219658",
+    "ModifiedDate": "1783117460754",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JMSPipeline')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/$value"
+    },
+    "Id": "34IntermediateAdapterRFC",
+    "Name": "34 - Intermediate Adapter - RFC",
+    "ResourceId": "0775c9d09f1849b58f9382dc3b336e3e",
+    "Description": "<p></p>",
+    "ShortText": "Intermediate Adapter - RFC - Add RFC Connection and RFC Resource in SAP Cloud Connector + Create RFC Destination in BTP + Connectivity Test + Do RFC Calls in different Scenarios.",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783118878229",
+    "ModifiedDate": "1783119590967",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('34IntermediateAdapterRFC')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/$value"
+    },
+    "Id": "35PracticingAMSSupportScenarios",
+    "Name": "35 - Practicing AMS Support Scenarios",
+    "ResourceId": "3e0d1cc9ac0d4eee855cf398e329cad9",
+    "Description": "<p></p>",
+    "ShortText": "Different usefull Scenarios for AMS Support Training",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783283045860",
+    "ModifiedDate": "1783283045868",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('35PracticingAMSSupportScenarios')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/$value"
+    },
+    "Id": "36UsingKafkaAdapterIntermediateLevel",
+    "Name": "36 - Using  Kafka Adapter in different Scenarios",
+    "ResourceId": "6c401faba6924a7f8e9442d662d30a99",
+    "Description": "<p></p>",
+    "ShortText": "Using  Kafka Adapter - in different Scenarios",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783864884478",
+    "ModifiedDate": "1783973755815",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('36UsingKafkaAdapterIntermediateLevel')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/$value"
+    },
+    "Id": "37SAPAPIMandAEMIntegrationComplexOperations",
+    "Name": "37 - SAP APIM and AEM Integration Complex Operations",
+    "ResourceId": "b772562d35d64101a474ea69a873425b",
+    "Description": "<p></p>",
+    "ShortText": "SAP APIM and AEM Integration Complex Operations",
+    "Version": "",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783864765914",
+    "ModifiedDate": "1783864765922",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('37SAPAPIMandAEMIntegrationComplexOperations')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/$value"
+    },
+    "Id": "AEMiFlowSample",
+    "Name": "38 - AEM iFlow Advanced Scenarios",
+    "ResourceId": "28398acdf0ac407b8891ed08232718b2",
+    "Description": "<p></p>",
+    "ShortText": "Sample integration package provided as part of Getting started and progress with SAP Integration Suite, Advanced Event Mesh",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783264212620",
+    "ModifiedDate": "1783321677472",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AEMiFlowSample')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/$value"
+    },
+    "Id": "P001POCFluxys",
+    "Name": "39 - OGE_Testing_Scenarios",
+    "ResourceId": "1264e414f2dc440c91ed796d0db01cf0",
+    "Description": "<p></p>",
+    "ShortText": "This package contains the poc about the fluxys interface.",
+    "Version": "1.0.0",
+    "Vendor": "oge.com",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783264743380",
+    "ModifiedDate": "1783264826548",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P001POCFluxys')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/$value"
+    },
+    "Id": "P000Templates",
+    "Name": "40 - Advanced_Mapping_Templates",
+    "ResourceId": "44540a019695454a9646a93b18a3b3ce",
+    "Description": "<p></p>",
+    "ShortText": "Different Advanced Mapping Templates",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783270418847",
+    "ModifiedDate": "1783278115114",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('P000Templates')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/$value"
+    },
+    "Id": "41IRRCCPlayroomCollection",
+    "Name": "41 - IRexho PR202 @ RCG RCC Playroom Collection",
+    "ResourceId": "4dd15be26ac248bfaea1ef37f74cfde8",
+    "Description": "<p></p>",
+    "ShortText": "Different Scenarios built and tested by IRexho @ RCG RCC SANDBOX",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783284054127",
+    "ModifiedDate": "1783285958335",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('41IRRCCPlayroomCollection')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/$value"
+    },
+    "Id": "42PracticalSAPB2BEDI",
+    "Name": "42 - Practical SAP B2B EDI",
+    "ResourceId": "8897501db2a349a3b0b4af8bf7f787dc",
+    "Description": "<p></p>",
+    "ShortText": "Practical SAP B2B EDI",
+    "Version": "1.0.0",
+    "Vendor": "",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1784015596940",
+    "ModifiedDate": "1784016033053",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('42PracticalSAPB2BEDI')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/$value"
+    },
+    "Id": "AdvancedEventMeshAdapterforSAPIntegrationSuite",
+    "Name": "Advanced Event Mesh Adapter for SAP Integration Suite",
+    "ResourceId": "e2f8b14b85d44ad98a07c0ca17806379",
+    "Description": "<p>The advanced event mesh adapters enable the exchange of events to and from advanced event mesh brokers.</p>\n<p><strong>Features:</strong></p>\n<p><strong>Sender:</strong></p>\n<ul style=\"list-style-type: disc\">\n <li>\n  <p>Consume Guaranteed (persistent) messages from an advanced event mesh queue</p>\n  <ul style=\"list-style-type: circle\">\n   <li>\n    <p>Support for all queue types: Exclusive, Non-exclusive, and Partitioned queues</p>\n   </li>\n  </ul>\n </li>\n <li>\n  <p>Consume Direct (non-persistent) messages using a Topic Subscription</p>\n </li>\n <li>\n  <p>Number of Parallel Consumers</p>\n </li>\n <li>\n  <p>Choice of Acknowledgement Mode</p>\n  <ul style=\"list-style-type: circle\">\n   <li>\n    <p>Immediate after message received</p>\n   </li>\n   <li>\n    <p>After successful completion of the message exchange</p>\n   </li>\n  </ul>\n </li>\n <li>\n  <p>Adapter-level message retry properties</p>\n  <ul style=\"list-style-type: circle\">\n   <li>\n    <p>Initial delay until 2nd attempt</p>\n   </li>\n   <li>\n    <p>max attempts</p>\n   </li>\n   <li>\n    <p>exponential interval multiplier</p>\n   </li>\n   <li>\n    <p>support for REJECTED or FAILED outcomes for negative acknowledgements after delivery attempts exhausted</p>\n   </li>\n  </ul>\n </li>\n</ul>\n<p><strong>Receiver:</strong></p>\n<ul style=\"list-style-type: disc\">\n <li>\n  <p>Publish Guaranteed (persistent) messages to a Topic (recommended) or Queue in advanced event mesh</p>\n </li>\n <li>\n  <p>Publish Direct (non-persistent) messages to a Topic in advanced event mesh</p>\n </li>\n <li>\n  <p>Destination can be dynamically set at runtime via header or property expression</p>\n </li>\n <li>\n  <p>Support for multiple message payload types: Text, Byte, Map message types</p>\n </li>\n <li>\n  <p>Turn publish into a request/reply “Requestor” that send a message to the Destination, sets ReplyToAddress and CorrelationID, and synchronously waits for a response</p>\n </li>\n <li>\n  <p>Set User Properties on outgoing message</p>\n </li>\n <li>\n  <p>Set SMF message properties such as Priority, DMQ Eligible, and CorrelationId on outgoing message</p>\n </li>\n</ul>\n<p><strong>Connection with advanced event mesh broker:</strong></p>\n<ul style=\"list-style-type: disc\">\n <li>\n  <p>Connect to any broker</p>\n </li>\n <li>\n  <p>Support for various authentication modes:</p>\n  <ul style=\"list-style-type: circle\">\n   <li>\n    <p>Basic</p>\n   </li>\n   <li>\n    <p>Client Certificate</p>\n   </li>\n   <li>\n    <p>OAuth2</p>\n   </li>\n  </ul>\n </li>\n <li>\n  <p>Support for setting less common connection properties</p>\n </li>\n</ul>\n<p><strong><em>The adapter is available only for certain service plans of the SAP Integration Suite. For more information, see SAP Note <a href=\"https://me.sap.com/notes/3188446\" rel=\"nofollow\">3188446</a>.</em></strong></p>",
+    "ShortText": "The advanced event mesh adapters enable the exchange of events to and from advanced event mesh brokers.",
+    "Version": "1.4.2",
+    "Vendor": "SAP",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "READ_ONLY",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783264525681",
+    "ModifiedDate": "1783264525694",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "SAPIntegrationSuiteadvancedeventmesh,SAPEventMesh,SAPCloudPlatformIntegrationSuite",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AdvancedEventMeshAdapterforSAPIntegrationSuite')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/$value"
+    },
+    "Id": "AIAdapterforSAPIntegrationSuite",
+    "Name": "AI Adapter for SAP Integration Suite",
+    "ResourceId": "927421ddd11f4fb88bb1ef59d3696d86",
+    "Description": "<p>The AI adapter facilitates and accelerates the implementation time and reduces the complexity of connecting to Generative AI Hub (SAP AI Core) and other AI providers. The adapter is available only for Standard service plans and above of the SAP Integration Suite. For more information, see SAP Note&nbsp;<a href=\"https://launchpad.support.sap.com/#/notes/3188446\" rel=\"nofollow\">3188446</a>.</p>\n<ul>\n<li>AI Adapter has the following variants available: <strong>AICore-GenAIHub</strong>, <strong>Custom-OpenAI-REST</strong>, and <strong>Custom-Claude-REST</strong>.</li>\n<li>AI Adapter supports <strong>OAuth2 Client Credential</strong> (<em>User Credentials)</em> and<strong> API Key Alias (</strong><em>Secure Parameter</em><strong>)</strong> authentication methods for the AICore-GenAIHub and Custom-OpenAI-REST, Custom-Claude-REST variant respectively.</li>\n<li>AICore-GenAIHub employs harmonized API to allow you to use different foundation models without changing the client code.</li>\n<li>You can configure orchestration to enable consumption of <strong>multiple GenAI models</strong> within a single workflow.</li>\n<li>Custom-OpenAI-REST allows you to access a range of features using APIs like <strong>Chat Completions</strong>, <strong>Platform</strong> and <strong>Responses</strong>.</li>\n<li>Custom-OpenAI-REST and Custom-Claude-REST support <strong>Basic</strong> configuration type that provides a convenient processing capability for supported versions whereas <strong>Advanced</strong> enables proficient users to perform calls with greater control while connecting to any API endpoint.&nbsp;</li>\n<li>Custom-Claude-REST allows you to access various Claude APIs like&nbsp;<strong>Message Batches</strong>, <strong>Messages</strong>, <strong>Models</strong>, <strong>Token Counting</strong>.</li>\n</ul>\n<p><strong>Documentation:</strong></p>\n<p>All documentation, including the User Guide, and Release Notes are included in the documentation tab of this package.</p>\n<p><strong>Download Location:</strong></p>\n<p>&nbsp;To install the Adapter, refer to the Adapter Guide located in the Documents tab.</p>",
+    "ShortText": "This package includes the AI Adapter and its documentation. The AI adapter for SAP Integration Suite facilitates and accelerates the implementation time and reduces the complexity of connecting to Generative AI Hub (SAP AI Core) and other AI providers.",
+    "Version": "1.1.0",
+    "Vendor": "SAP",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "READ_ONLY",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783246986229",
+    "ModifiedDate": "1783246986244",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "SAPAICore",
+    "Keywords": "",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('AIAdapterforSAPIntegrationSuite')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/$value"
+    },
+    "Id": "JiraAdapterforSAPIntegrationSuite",
+    "Name": "Jira Adapter for SAP Integration Suite",
+    "ResourceId": "fc8b33857d664f659cd93b7639eef415",
+    "Description": "<p>The Jira Adapter facilitates and accelerates the implementation time and reduces the complexity of connecting to Jira. The adapter is available only for Standard service plans and above of the SAP Integration Suite. For more information, see SAP Note <a href=\"https://launchpad.support.sap.com/#/notes/3188446\" rel=\"nofollow\">3188446</a>.</p>\n<p><strong>Feature highlights:</strong></p>\n<ul>\n<li><strong>Jira Operations Support:</strong> Offers support for all issue tracking and project operations.</li>\n<li><strong>Dynamic configuration with headers and properties:</strong><em>&nbsp;</em>Assigning dynamic values to different properties allows enhanced flexibility to your integration flows.</li>\n<li><strong>Support for JQL Query:</strong>&nbsp;You can perform advanced querying for CRUD(Create, Read, Update, Delete) operations using JQL query.</li>\n<li><strong>Ease of Access and Connectivity:</strong>&nbsp;Save connection related details on our platform to simplify operations and connectivity.&nbsp;</li>\n<li><strong>Configuration Type:</strong> Supports <strong>Basic </strong>configuration type that provides a convenient processing capability for supported versions, whereas <strong>Advanced </strong>enables proficient users to perform calls with greater control while connecting to any API endpoint.&nbsp;</li>\n</ul>\n<p><strong>Documentation:</strong></p>\n<p>All documentation, including the User Guide, and Release Notes are included in the <strong>Documents </strong>tab of this package.</p>\n<p><strong>Download Location:</strong></p>\n<p>To install the Adapter, refer to the Adapter Guide located in the Documents tab.</p>",
+    "ShortText": "This package includes the Jira Adapter and its documentation. The Jira Adapter facilitates and accelerates the implementation time and reduces the complexity of connecting to Jira.",
+    "Version": "1.1.1",
+    "Vendor": "SAP",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "READ_ONLY",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783247258089",
+    "ModifiedDate": "1783247258096",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "JIRA",
+    "Keywords": "Service Request,ITSM (IT Service Management),Change Management,Tickets,Asset Management,Incident Management,Bug,Help Desk,Incident",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "Technology Area Enterprise Technology",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('JiraAdapterforSAPIntegrationSuite')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/$value"
+    },
+    "Id": "OEMSAPERPIntegrationwithWorkday",
+    "Name": "SAP ERP Integration with Workday",
+    "ResourceId": "2efad02d3ffc4eb28b00c8ab5da16a6f",
+    "Description": "<p>This package supports the integration of some business processes between your Workday and your SAP ERP application. The included integration flows can be used as a starting point to accelerate your integration journey between SAP ERP and Workday.</p>\n<p>It supports the following business transactions:</p>\n<ul>\n<li>Receive Cost Center from SAP ERP to Workday.</li>\n<li>Receive Exchange Rate from SAP ERP to Workday.</li>\n</ul>\n<p>Version supported:&nbsp; SAP ECC 6.0 and above release.</p>",
+    "ShortText": "This package contains integration flows to replicates some business objects between SAP ERP and Workday. These integration flows can be used as a starting point to accelerate your integration journey between SAP ERP and Workday.",
+    "Version": "1.0.0",
+    "Vendor": "SAP",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783247037925",
+    "ModifiedDate": "1783247037939",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "SAPERP,Workday,SAP ERP",
+    "Keywords": "Cost Center,Exchange Rate,Workday,SAP ERP",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPERPIntegrationwithWorkday')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/$value"
+    },
+    "Id": "OEMSAPS4HANACloudIntegraionwithWorkday",
+    "Name": "SAP S/4HANA Cloud Integration with Workday",
+    "ResourceId": "3c6605c6230941a8bca3b6e0c86b134f",
+    "Description": "<p>This package supports the integration of some business processes between your Workday and your SAP S/4HANA Cloud suite integrated business application. The included integration flows can be used as a starting point to accelerate your integration journey between SAP S/4HANA Cloud and Workday.</p> \n<p>It supports the following business transactions:</p> \n<ul> \n <li>Replicate Cost Center from SAP S/4HANA Cloud to Workday.</li> \n <li>Replicate Exchange Rate from SAP S/4HANA Cloud to Workday.</li> \n <li>Replicate Employee from Workday to SAP S/4HANA Cloud.</li> \n</ul> \n<p>Version supported: SAP S/4HANA CLOUD 2011 and above.</p>",
+    "ShortText": "This package contains integration flows to replicates some business objects between SAP S/4HANA Cloud and Workday.",
+    "Version": "1.0.0",
+    "Vendor": "SAP",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783247170242",
+    "ModifiedDate": "1783247170255",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "SAP S/4HANA Cloud,Workday,SAPS4HANACloud",
+    "Keywords": "Cost Center,Exchange Rate,Workday,Currency,SAP S/4HANA Cloud,Employee,User",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('OEMSAPS4HANACloudIntegraionwithWorkday')/CustomTags"
+      }
+    }
+  },
+  {
+    "__metadata": {
+      "id": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')",
+      "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')",
+      "type": "com.sap.hci.api.IntegrationPackage",
+      "content_type": "application/octet-stream",
+      "media_src": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/$value",
+      "edit_media": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/$value"
+    },
+    "Id": "SAPS4HANACloudPublicEditionIntegrationwithJira",
+    "Name": "SAP S/4HANA Cloud Public Edition Integration with Jira",
+    "ResourceId": "fbc3002919dc42d98a28c1b9b99d3317",
+    "Description": "<p>This package supports the integration of core business processes between SAP S/4HANA Cloud Public Edition and Jira Cloud.</p>\n<p>The following business processes are supported</p>\n<ol>\n <li>Replicate Projects from SAP S/4HANA Cloud Public Edition to Jira Cloud</li>\n <li>Replicate Project Team Members from SAP S/4HANA Cloud Public Edition to Jira Cloud</li>\n <li>Replicate WBS Elements from SAP S/4HANA Cloud Public Edition to Jira Cloud</li>\n <li>Replicate Time Recordings from Jira Cloud to SAP S/4HANA Cloud Public Edition</li>\n</ol>",
+    "ShortText": "This package supports the integration between Jira Cloud and SAP S/4HANA Cloud Public Edition for both Master Data and Transactional Data",
+    "Version": "1.0.0",
+    "Vendor": "SAP",
+    "PartnerContent": false,
+    "UpdateAvailable": false,
+    "Mode": "EDIT_ALLOWED",
+    "SupportedPlatform": "Cloud Integration",
+    "ModifiedBy": "ilirjan.rexho@realcore.de",
+    "CreationDate": "1783247300576",
+    "ModifiedDate": "1783247300589",
+    "CreatedBy": "ilirjan.rexho@realcore.de",
+    "Products": "SAPS4HANACloud,JIRA,AtlassianJira,SAPCloudPlatformIntegration",
+    "Keywords": "Projects,Enterprise Projects,Professional Service Projects,WBS,WBS Elements,Time Recording,Workforce Timesheet,SAP S/4HANA Cloud,SAP S/4HANA Cloud Public Edition",
+    "Countries": "",
+    "Industries": "",
+    "LineOfBusiness": "",
+    "PackageContent": null,
+    "IntegrationDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/IntegrationDesigntimeArtifacts"
+      }
+    },
+    "ValueMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/ValueMappingDesigntimeArtifacts"
+      }
+    },
+    "MessageMappingDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/MessageMappingDesigntimeArtifacts"
+      }
+    },
+    "ScriptCollectionDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/ScriptCollectionDesigntimeArtifacts"
+      }
+    },
+    "DataTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/DataTypeDesigntimeArtifacts"
+      }
+    },
+    "MessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/MessageTypeDesigntimeArtifacts"
+      }
+    },
+    "FaultMessageTypeDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/FaultMessageTypeDesigntimeArtifacts"
+      }
+    },
+    "ServiceInterfaceDesigntimeArtifacts": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/ServiceInterfaceDesigntimeArtifacts"
+      }
+    },
+    "CustomTags": {
+      "__deferred": {
+        "uri": "https://47f506eatrial.it-cpitrial03.cfapps.ap21.hana.ondemand.com:443/api/v1/IntegrationPackages('SAPS4HANACloudPublicEditionIntegrationwithJira')/CustomTags"
+      }
+    }
+  }
+]

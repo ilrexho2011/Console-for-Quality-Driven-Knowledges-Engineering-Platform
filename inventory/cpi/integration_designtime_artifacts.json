@@ -1,0 +1,1916 @@
+[
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF06_Test_SMS_Message",
+    "name": "IR01_IF06_Test_SMS_Message",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "First_Run_with_Basic_Auth",
+    "name": "IR01_IF02_First_Run_with_Basic_Auth",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "Test_Email_with_OAuth2_Code",
+    "name": "IR01_IF07_Test_Email_with_OAuth2_Code",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR00_IF00_My_Template_Iflow_with_Exception_Handling",
+    "name": "IR00_IF00_My_Template_Iflow_with_Exception_Handling",
+    "version": "Active"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF11_Send_Error_iflows_to_ANS",
+    "name": "IR01_IF11_Send_Error_iflows_to_ANS",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF09_Access_Message_Processing_ErrorLogs_2",
+    "name": "IR01_IF09_Access_Message_Processing_Logs_Mess_GuID",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF04_Test_SftpServer_60min",
+    "name": "IR01_IF04_Test_Cloud_SftpServer_60min",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF12_MessageLogs_Alert_v2",
+    "name": "IR01_IF12_MessageLogs_Alert_v2",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF13_Fetching_Failed_Iflow_Error_Message_Details",
+    "name": "IR01_IF13_Fetching_Failed_Iflow_Error_Message_Details",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF08_Access_Message_Processing_Logs",
+    "name": "IR01_IF08_Access_Message_Processing_Logs",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF12_MessageLogs_Alert",
+    "name": "IR01_IF12_MessageLogs_Alert",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF14_Email_Custom_Alert_Notification_for_failed_iFlows_in_SAP_CPI",
+    "name": "IR01_IF14_Email_Custom_Alert_Notification_for_failed_iFlows_in_SAP_CPI",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF15_MY_MPL_Alert_System",
+    "name": "IR01_IF15_MY_MPL_Alert_System",
+    "version": "1.0.7"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "First_Run",
+    "name": "IR01_IF01_First_Run",
+    "version": "1.0.5"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF03_Test_SqlServer",
+    "name": "IR01_IF03_Test_OnPremise_SqlServer",
+    "version": "1.0.5"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF00_Global_Variables",
+    "name": "IR00_IF00_Global_Variables",
+    "version": "Active"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF03_Send_MessageProcessingLogs_to_ANS",
+    "name": "IR01_IF10_Send_MessageProcessingLogs_to_ANS",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF05_Test_OnPremise_SFTP_Passthrough_Source_to_Target",
+    "name": "IR01_IF05_Test_OnPremise_SFTP_Passthrough_Source_to_Target",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF09_Access_Message_Processing_Logs_Mess_GuID_AI4BIZ_MVP",
+    "name": "IR01_IF09_Access_Message_Processing_Logs_Mess_GuID_AI4BIZ_MVP",
+    "version": "Active"
+  },
+  {
+    "package_id": "FIRST",
+    "id": "IR01_IF13_Fetching_Failed_Iflow_Error_Messages_Text_AI4BIZ_MVP",
+    "name": "IR01_IF13_Fetching_Failed_Iflow_Error_Messages_Text_AI4BIZ_MVP",
+    "version": "Active"
+  },
+  {
+    "package_id": "Hello",
+    "id": "Say_hello_using_constant_body",
+    "name": "IR02_IF03_Use_of_Constants_in_Body",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Hello",
+    "id": "First_Example_Of_Content_Modifier",
+    "name": "IR02_IF02_First_Example_Of_Content_Modifier",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Hello",
+    "id": "Say_hello_using_constant_header_property_and_body",
+    "name": "IR02_IF04_Use_of_Contants_in_header_property_and_body",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Hello",
+    "id": "Say_hello_using_http_header_and_http_body_from_Postman",
+    "name": "IR02_IF05_Use_http_header_http_body_through_Postman",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Hello",
+    "id": "Using_Http_Headers_and_Http_Body",
+    "name": "IR02_IF07_Using_Http_Headers_Http_Body",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Hello",
+    "id": "Content_Modifier_Basics",
+    "name": "IR02_IF01_Content_Modifier_Basics",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Hello",
+    "id": "Say_hello_using_XPath_header_and_XPath_property",
+    "name": "IR02_IF06_Use_XPath_header_XPath_property",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Do_GET_call_with_dynamic_path",
+    "name": "IR03_IF04_Do_GET_Call_with_Dynamic_Path",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Do_POST_PUT_PATCH_DELETE_calls_and_Dynamic_method",
+    "name": "IR03_IF06_Do_GET_POST_PUT_PATCH_DELETE_Calls_and_Dynamic_Method",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Get_Customers_from_NW_using_HTTP",
+    "name": "IR03_IF05_Get_Customers_from_NW_using_HTTP",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Do_GET_call_with_dynamic_query_string",
+    "name": "IR03_IF07_Do_POST_Call_with_Dynamic_Query_String",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Get_sender_HTTP_url_path_and_query_string",
+    "name": "IR03_IF09_Get_Sender_HTTP_Url_Path_and_Query_String",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Do_GET_call",
+    "name": "IR03_IF01_Do_GET_Call",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Do_GET_Call_v2",
+    "name": "IR03_IF02_Do_GET_Call_v2",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Do_GET_call_with_Basic_Authentication",
+    "name": "IR03_IF03_Do_GET_Call_with_Basic_Authentication",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Get_different_Methods_through_Dynamic_Selection",
+    "name": "IR03_IF08_Get_different_Methods_through_Dynamic_Selection",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "Retry_failed_http_requests",
+    "name": "IR03_IF10_Retry_failed_http_requests",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "HTTP",
+    "id": "IR03_IF11_Retry_failed_http_requests_intermitent",
+    "name": "IR03_IF11_Retry_failed_http_requests_intermitent",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Soap",
+    "id": "Sender_SOAP_Use_ready_available_WSDL_as_SAP_CI_WSDL",
+    "name": "IR04_IF05_Sender_SOAP_Use_ready_available_WSDL_as_SAP_CI_WSDL",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Soap",
+    "id": "Call_to_calculator_web_service",
+    "name": "IR04_IF01_Call_to_Calculator_Web_Service",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Soap",
+    "id": "Sender_SOAP_any_dynamic_request_XML_and_response_XML",
+    "name": "IR04_IF03_Sender_SOAP_any_Dynamic_request_XML_and_response_XML",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Soap",
+    "id": "Have_a_look_on_Workday_web_service",
+    "name": "IR04_IF02_Have_a_look_on_Workday_web_service",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Soap",
+    "id": "Sender_SOAP_Sync_Async_with_and_without_return_errors",
+    "name": "IR04_IF04_Sender_SOAP_Sync_Async_with_and_without_return_errors",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "OData",
+    "id": "OData_V2_-_Do_PUT_To_Update_Only_One_Field_of_A_Product",
+    "name": "IR05_IF07_OData_V2_Do_PUT_To_Update_Only_One_Field_of_A_Product",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OData",
+    "id": "OData_V2_batch_processing",
+    "name": "IR05_IF08_OData_V2_batch_processing",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OData",
+    "id": "OData_V2_-_Do_DELETE_To_Delete_A_Product",
+    "name": "IR05_IF04_OData_V2_Do_DELETE_to_Delete_A_Product",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OData",
+    "id": "OData_V2_POST_PUT_PATCH_and_DELETE_single_Product",
+    "name": "IR05_IF09_OData_V2_Do_POST_To_Create_A_Single_Product",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OData",
+    "id": "OData_Get_All_Northwind_Customers",
+    "name": "IR05_IF02_OData_Get_All_Northwind_Customers",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OData",
+    "id": "OData_Get_Northwind_Customers_with_query_options",
+    "name": "IR05_IF03_OData_Get_Northwind_Customers_with_query_options",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OData",
+    "id": "OData_V2_-_Do_MERGE_try_update_A_Field_of_A_Product",
+    "name": "IR05_IF05_OData_V2_Do_MERGE_try_update_A_Field_of_A_Product",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OData",
+    "id": "OData_V2_-_Do_PUT_To_Update_All_Fields_of_A_Product",
+    "name": "IR05_IF06_OData_V2_Do_PUT_To_Update_All_Fields_of_A_Product",
+    "version": "Active"
+  },
+  {
+    "package_id": "OData",
+    "id": "Northwind_V2_GET_passthrough",
+    "name": "IR05_IF01_Northwind_V2_GET_passthrough",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "06PracticewithSFTPAdapter",
+    "id": "IR_IF034_SFTP_Passthrough_Sub_Source_to_Target",
+    "name": "IR06_IF03_SFTP_Passthrough_Sub_Source_to_Target",
+    "version": "Active"
+  },
+  {
+    "package_id": "06PracticewithSFTPAdapter",
+    "id": "PR006_IF002_SFTP2FTP",
+    "name": "IR06_IF06_Sending_File_Sftp2Ftp",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "06PracticewithSFTPAdapter",
+    "id": "IR_IF034_SFTP_Passthrough_Source_to_Target",
+    "name": "IR06_IF02_SFTP_Passthrough_Source_to_Target",
+    "version": "Active"
+  },
+  {
+    "package_id": "06PracticewithSFTPAdapter",
+    "id": "IR_IF034_SFTP_Poll_Enrich_Single_File",
+    "name": "IR06_IF05_SFTP_Poll_Enrich_Single_File",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "06PracticewithSFTPAdapter",
+    "id": "IR_IF034_SFTP_Passthrough_People_Source_to_Target",
+    "name": "IR06_IF01_SFTP_Passthrough_People_Source_to_Target",
+    "version": "Active"
+  },
+  {
+    "package_id": "06PracticewithSFTPAdapter",
+    "id": "IR_IF034_SFTP_Passthrough_Sample_Source_to_Target",
+    "name": "IR06_IF04_SFTP_Poll_Enrich_Multiple_File_and_Delete",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "Router",
+    "id": "IR_IF039_Calculator_Simulation",
+    "name": "IR07_IF04_Calculator_Simulation_Groovy",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Router",
+    "id": "Routing_Options",
+    "name": "IR07_IF01_Router_First_Example",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Router",
+    "id": "IR_IF039_Calculator_Simulation_Mapping",
+    "name": "IR07_IF05_Calculator_Simulation_Mapping",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Router",
+    "id": "Router_-_You_always_have_a_choice",
+    "name": "IR07_IF02_Router_You_always_have_a_choice",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Router",
+    "id": "Router_-_End_or_continue_if_no_data",
+    "name": "IR07_IF03_Router_End_or_continue_if_no_data",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Router",
+    "id": "IR_IF041_Router_Configuration",
+    "name": "IR07_IF06_Router_Configuration",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingGeneralSplitterandIteratingSplitter",
+    "id": "Split_by_Token",
+    "name": "IR08_IF06_Split_by_Token",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingGeneralSplitterandIteratingSplitter",
+    "id": "Split_XML_with_namespaces",
+    "name": "IR08_IF07_Split_XML_with_namespaces",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingGeneralSplitterandIteratingSplitter",
+    "id": "Split_by_Line_Break",
+    "name": "IR08_IF05_Split_by_Line_Break",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingGeneralSplitterandIteratingSplitter",
+    "id": "Iterating_Splitter",
+    "name": "IR08_IF02_Iterating_Splitter",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingGeneralSplitterandIteratingSplitter",
+    "id": "Nested_General_Splitter",
+    "name": "IR08_IF03_Nested_General_Splitter",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingGeneralSplitterandIteratingSplitter",
+    "id": "General_Splitter",
+    "name": "IR08_IF01_General_Splitter",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingGeneralSplitterandIteratingSplitter",
+    "id": "Nested_Iterating_Splitter",
+    "name": "IR08_IF04_Nested_Iterating_Splitter",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingMulticast",
+    "id": "Multicast_manually_with_Local_Integration_Processes",
+    "name": "IR09_IF03_Multicast_manually_with_Local_Integration_Processes",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingMulticast",
+    "id": "Multicast_manually",
+    "name": "IR09_IF02_Multicast_manually",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingMulticast",
+    "id": "Access_header_property_before_inside_and_after_Multicast",
+    "name": "IR09_IF05_Header_and Property_Access_BeforeDuringAndAfter_Multicast",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingMulticast",
+    "id": "Multicast_to_multiple_routes",
+    "name": "IR09_IF01_Multicast_with_multiple_routings",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicRoutingMulticast",
+    "id": "Multicast_to_multiple_routes_gather_back_all_messages_combined",
+    "name": "IR09_IF04_Multicast_in_multiple_routing_and_combined_gatherof_all_messages",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF11_Data_Conversion_Encoding_Decoding",
+    "name": "IR10_IF11_Data_Conversion_Encoding_Decoding",
+    "version": "Active"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF03_Convert_XML_to_CSV_Occurrence",
+    "name": "IR10_IF03_Convert_XML_to_CSV_Occurrence",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF04_Convert_CSV_to_XML_Columns",
+    "name": "IR10_IF04_Convert_CSV_to_XML_Columns",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF01_Convert_XML_to_JSON_number_boolean_null_empty",
+    "name": "IR10_IF01_Convert_XML_to_JSON_number_boolean_null_empty ",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF07_Base64_Encoding_Decoding",
+    "name": "IR10_IF07_Base64_Encoding_Decoding",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "Convert_CSV_to_XML",
+    "name": "IR10_IF04_Convert_CSV_to_XML",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF02_Convert_JSON_array_to_XML_copy",
+    "name": "IR10_IF02_Convert_JSON_with_array_to_XML",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF03_Convert_XML_to_CSV_Optional_Field",
+    "name": "IR10_IF03_Convert_XML_to_CSV_Optional_Field",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF08_Base64_Embed_PDF_and_Image_in_Plain_XML",
+    "name": "IR10_IF08_Base64_Embed_PDF_and_Image_in_Plain_XML",
+    "version": "Active"
+  },
+  {
+    "package_id": "Converter",
+    "id": "Convert_JSON_to_XML",
+    "name": "IR10_IF02_Convert_JSON_to_XML",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "Convert_XML_to_CSV",
+    "name": "IR10_IF03_Convert_XML_to_CSV",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF04_Convert_CSV_with_header_to_XML",
+    "name": "IR10_IF04_Convert_CSV_with header_to_XML",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF01_Convert_XML_to_JSON_Root_Suppress",
+    "name": "IR10_IF01_Convert_XML_to_JSON_Root_Suppress",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "Convert_XML_to_JSON",
+    "name": "IR10_IF01_Convert_XML_to_JSON",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF01_Convert_XML_to_JSON_Array",
+    "name": "IR10_IF01_Convert_XML_to_JSON_Array",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF03_Convert_XML_to_CSV_with_parent",
+    "name": "IR10_IF03_Convert_XML_to_CSV_with_parent",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF02_Convert_JSON_to_XML_without_root",
+    "name": "IR10_IF02_Convert_JSON_to_XML_without_root",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF04_Convert_CSV_to_XML_exclude_active",
+    "name": "IR10_IF04_Convert_CSV_to_XML_exclude_active",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR11_IF05_Base64_Encoder_Step",
+    "name": "IR10_IF05_Base64_Encoder_Step",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF10_Base64_Groovy_Mapping_Decode_Bytes_to_Property_and_Body",
+    "name": "IR10_IF10_Base64_Groovy_Mapping_Decode_Bytes_to_Property_and_Body",
+    "version": "Active"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF03_Convert_XML_to_CSV_Other_Attributes",
+    "name": "IR10_IF03_Convert_XML_to_CSV_with_Attributes",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF01_Convert_XML_to_JSON_with_Namespace",
+    "name": "IR10_IF01_Convert_XML_to_JSON_with_Namespace",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF25_Base64_use_Groovy_Embed_PDF_and_Image_in_XML_and_JSON_copy",
+    "name": "IR10_IF09_Base64_use_Groovy_Embed_PDF_and_Image_in_XML_and_JSON",
+    "version": "Active"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF06_Base64_Decoder_Step",
+    "name": "IR10_IF06_Base64_Decoder_Step",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF02_Convert_JSON_to_XML_with_namespace",
+    "name": "IR10_IF02_Convert_JSON_to_XML_with_Namespace",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF02_Convert_JSON_to_XML_no_root_namespace",
+    "name": "IR10_IF02_Convert_JSON_to_XML_no_root_namespace",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "Converter",
+    "id": "IR10_IF01_Convert_XML_with_attributes_to_JSON",
+    "name": "IR10_IF01_Convert_XML_with_attributes_to_JSON",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IF_Dynamic_Ref_Mapping",
+    "name": "IR11_IF04_Dynamic_Ref_Mapping",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IR11_IF08_Exercise03_Reusable_Message_Mapping_Artifacts_and_Error_Handling",
+    "name": "IR11_IF08_Exercise03_Reusable_Message_Mapping_Artifacts_and_Error_Handling",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IF_FirstName_LastName_to_FullName_Mandatory",
+    "name": "IR11_IF02_FirstName_LastName_to_FullName_Mandatory",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IF_Static_Ref_Mapping",
+    "name": "IR11_IF03_Static_Ref_Mapping",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IR11_IF08_Exercise03_Reusable_Message_Mapping_Artifacts_and_Error_Handling_2",
+    "name": "IR11_IF08_Exercise03_Reusable_Message_Mapping_Artifacts_and_Error_Handling_2",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IF_FirstName_LastName_to_FullName",
+    "name": "IR11_IF01_FirstName_LastName_to_FullName",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IR11_IF06_Exercose01_Simple_Field_to_Field_Mapping_with_Standard_Functions",
+    "name": "IR11_IF06_Exercise01_Simple_Field_to_Field_Mapping_with_Standard_Functions",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IR11_IF05_MM_CategoryFlat_to_CategoryFlat_FilterByStatusCode",
+    "name": "IR11_IF05_MM_CategoryFlat_to_CategoryFlat_Conditional_FilterByStatusCode",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IR11_IF08_Exercise03_Reusable_Message_Mapping_Artifacts_and_Error_Handling_1",
+    "name": "IR11_IF08_Exercise03_Reusable_Message_Mapping_Artifacts_and_Error_Handling_1",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IR11_IF00_Message_Mapping_Sample",
+    "name": "IR11_IF00_Message_Mapping_Sample",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "BasicMessageMappingFundamentalsStepbyStep",
+    "id": "IR11_IF07_Exercise02_Advanced_Mapping_with_Conditional_Logic_and_UDF",
+    "name": "IR11_IF07_Exercise02_Advanced_Mapping_with_Conditional_Logic_and_UDF",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "12MessageMappingAdvancedConcepts",
+    "id": "IR12_IF01_Dyn_Ref_ZMM_CategoryFlat_to_CategoryFlatEnriched",
+    "name": "IR12_IF01_Dyn_Ref_ZMM_CategoryFlat_to_CategoryFlatEnriched",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "12MessageMappingAdvancedConcepts",
+    "id": "IR12_IF02_Get_Set_Header_and_Property_in_Message_Mapping_v2",
+    "name": "IR12_IF02_Get_Set_Header_and_Property_in_Message_Mapping_v2",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "12MessageMappingAdvancedConcepts",
+    "id": "IR12_IF01_Get_Set_Header_Property_in_Message_Mapping",
+    "name": "IR12_IF02_Get_Set_Header_and_Property_in_Message_Mapping",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "12MessageMappingAdvancedConcepts",
+    "id": "IR12_IF03_MM_CategoryFlat_to_CategoryFlat_Nested_Conditional_FilterByStatusCode",
+    "name": "IR12_IF04_MM_CategoryFlat_to_CategoryFlat_Nested_Conditional_FilterByStatusCode",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "12MessageMappingAdvancedConcepts",
+    "id": "IR12_IF03_MM_CategoryFlat_to_CategoryFlat_Conditional_CreateIF_FilterByStatusCode",
+    "name": "IR12_IF03_MM_CategoryFlat_to_CategoryFlat_Conditional_IF_FilterByStatusCode",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF09_Exercise03_Supplier_Invoice_Processing",
+    "name": "IR13_IF09_Exercise03_Supplier_Invoice_Processing",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF01_Introducing_Groovy_Scripts",
+    "name": "IR13_IF01_Introducing_Groovy_Scripts",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF05_Using_Headers_and_Properties_in_XSLT",
+    "name": "IR13_IF05_Using_Headers_and_Properties_in_XSLT",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF06_XML_Merging_Documents_in_XSLT",
+    "name": "IR13_IF06_XML_Merging_Documents_in_XSLT",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF02_Introducing_Filters",
+    "name": "IR13_IF02_Introducing_Filters",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF04_Using_Filter_Odata_XSLT_Join_Gather",
+    "name": "IR13_IF03_Using_Filter_Odata_XSLT_Join_Gather",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF07_Exercise01_Employee_Data_Synchronization",
+    "name": "IR13_IF07_Exercise01_Employee_Data_Synchronization",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF08_06_-_Exercise02_Order_Processing_and_Validation_Flow",
+    "name": "IR13_IF08_Exercise02_Order_Processing_and_Validation_Flow",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF03_XML_Manipulation_with_Groovy_Part_1",
+    "name": "IR13_IF04_XML_Manipulation_with_Groovy_Part_1",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "OtherTransformationsGroovyEncodingDecodingMessEnricher",
+    "id": "IR13_IF10_Content_Enricher_and_Request_Reply",
+    "name": "IR13_IF10_Content_Enricher_and_Request_Reply",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR14_IF05_Zip_Multiple_Files_Dynamically_using_Groovy_v2",
+    "name": "IR14_IF05_Zip_Multiple_Files_Dynamically_using_Groovy_v2",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR14_IF06_Exercise_01_Order_Processing_to_Multiple_Destinations",
+    "name": "IR14_IF06_Exercise_01_Order_Processing_to_Multiple_Destinations",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR14_IF06_Consolidating_Order_Status_Updates",
+    "name": "IR14_IF06_Exercise_03_Consolidating_Order_Status_Updates",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF01_ZIP_Compression_Step",
+    "name": "IR14_IF01_ZIP_Compression_Step",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF01_ZIP_Compression_CamelFileName_Step",
+    "name": "IR14_IF01_ZIP_Compression2_CamelFileName_Step",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF03_Unzip_Multiple_Files",
+    "name": "IR14_IF03_Unzip_Multiple_Files",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF04_Zip_Multiple_Files_using_Gather_and_Zip_Aggregation_Named",
+    "name": "IR14_IF04_Zip_Multiple_Files_using_Gather_with_Zip_Aggregation_Named",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF04_Zip_Multiple_Files_using_Gather_and_Zip_Aggregation",
+    "name": "IR14_IF04_Zip_Multiple_Files_using_Gather_with_Zip_Aggregation",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF02_ZIP_Decompression_Step",
+    "name": "IR14_IF02_ZIP_Decompression_Step",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR14_IF05_Zip_Multiple_Files_Dynamically_using_Groovy",
+    "name": "IR14_IF05_Zip_Multiple_Files_Dynamically_using_Groovy",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR14_IF06_Exercise_02_SFTP2JDBC_Employee_Data_Processing_Or_Alerting",
+    "name": "IR14_IF06_Exercise_02_SFTP2JDBC_Employee_Data_Processing_Or_Alerting",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF01_ZIP_Compression2Dynamic_CamelFileName_Step",
+    "name": "IR14_IF01_ZIP_Compression2_Dynamic_CamelFileName_Step",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF03_Unzip_Multiple_Files_Groovy",
+    "name": "IR14_IF03_Unzip_Multiple_Files_Groovy",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "22Managingpluginssharingmessagesintosmallerpartsandreunitingthem",
+    "id": "IR22_IF03_Unzip_Multiple_Files_Groovy_NoFolder",
+    "name": "IR14_IF03_Unzip_Multiple_Files_Groovy_NoFolder",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF04_JDBC_SAP_HANA_CLOUD_DB",
+    "name": "IR15_IF05_JDBC_SAP_HANA_CLOUD_DB_BatchMode",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF06_JDBC_MSSQL",
+    "name": "IR15_IF06_JDBC_MSSQL",
+    "version": "Active"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF02_Test_OnPremise_SqlServer_Connectivity",
+    "name": "IR15_IF03_Test_OnPremise_SqlServer_Connectivity",
+    "version": "Active"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF10_JDBC_MSSQL_DemoCustomers_INSERT_CamelSqlParameters_BatchMode",
+    "name": "IR15_IF10_JDBC_MSSQL_DemoCustomers_INSERT_CamelSqlParameters_BatchMode",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF08_JDBC_MSSQL_BatchMode_NonAtomic",
+    "name": "IR15_IF08_JDBC_MSSQL_BatchMode_NonAtomic",
+    "version": "Active"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF01_Open_Connector_-_DB_Get_User_List",
+    "name": "IR15_IF01_Open Connector - DB Get User List",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF02_Connection_Test_JDBC_MSSQL",
+    "name": "IR15_IF02_Connection_Test_JDBC_MSSQL",
+    "version": "Active"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF09_JDBC_MSSQL_DemoCustomers_DELETE_CamelSqlParameters_BatchMode",
+    "name": "IR15_IF09_JDBC_MSSQL_DemoCustomers_DELETE_CamelSqlParameters_BatchMode",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF07_JDBC_MSSQL_BatchMode_Atomic",
+    "name": "IR15_IF07_JDBC_MSSQL_BatchMode_Atomic",
+    "version": "Active"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF11_JDBC_MSSQL_DemoCustomers_UPDATE_CamelSqlParameters_BatchMode",
+    "name": "IR15_IF11_JDBC_MSSQL_DemoCustomers_UPDATE_CamelSqlParameters_BatchMode",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "ConnectorsinCloudIntegration",
+    "id": "IR15_IF03_JDBC_SAP_HANA_CLOUD_DB",
+    "name": "IR15_IF04_JDBC_SAP_HANA_CLOUD_DB",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF06_Email_Alert_Notifications_For_SAP_CPI",
+    "name": "IR16_IF06_Email_Alert_Notifications_For_SAP_CPI",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF05_MY_MPL_Alert_System",
+    "name": "IR16_IF05_MY_MPL_Alert_System",
+    "version": "1.0.6"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF07_Generic_Write_Global_Variable",
+    "name": "IR16_IF07_Generic_Write_Global_Variable",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF08_Generic_Read_Global_Variable",
+    "name": "IR16_IF08_Generic_Read_Global_Variable",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF00_My_Template_Iflow_with_Exception_Handling_copy",
+    "name": "IR16_IF00_My_Template_Iflow_with_Exception_Handling",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF00_Read_and_Write_Variable_IFlow_4",
+    "name": "IR16_IF00_Read_and_Write_Variable_IFlow_4",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF01_Northwind_Orders_via_OrderID_in_Payload_using_Variable",
+    "name": "IR16_IF01_Northwind_Orders_via_OrderID_in_Payload_using_Variable",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF00_Read_Variable_IFlow_5",
+    "name": "IR16_IF00_Read_Variable_IFlow_5",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF10_Generic_Error_Handler",
+    "name": "IR16_IF10_Generic_Error_Handler",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF00_Read_and_Write_Variable_IFlow_1",
+    "name": "IR16_IF00_Read_and_Write_Variable_IFlow_1",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF06_Store_SAP_CPI_Message_Processing_Logs_in_On_Premise_SQL_DB",
+    "name": "IR16_IF06_Store_SAP_CPI_Message_Processing_Logs_in_On_Premise_SQL_DB",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF00_Read_and_Write_Variable_IFlow_2",
+    "name": "IR16_IF00_Read_and_Write_Variable_IFlow_2",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF09_Simulate_Error_Handle_Error",
+    "name": "IR16_IF09_Simulate_Error_Handle_Error",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF00_Read_and_Write_Variable_IFlow_3",
+    "name": "IR16_IF00_Read_and_Write_Variable_IFlow_3",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF04_Fetching_Failed_Iflow_Error_Message_Details",
+    "name": "IR16_IF04_Fetching_Failed_Iflow_Error_Message_Details",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF01_Global_Variables",
+    "name": "IR16_IF00_Global_Variables",
+    "version": "Active"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF03_Access_Message_Processing_Logs_Error_Informations",
+    "name": "IR16_IF03_Access_Message_Processing_Logs_Mess_GuID",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF01_Northwind_Orders_via_Timestamp_in_Payload_using_Variable",
+    "name": "IR16_IF02_Northwind_Orders_via_Timestamp_in_Payload_using_Variable",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "VariablesandExceptionHandlinginSAPCPI",
+    "id": "IR16_IF06_Store_SAP_CPI_Message_Processing_Logs_in_SAP_HANA_Cloud",
+    "name": "IR16_IF06_Store_SAP_CPI_Message_Processing_Logs_in_SAP_HANA_Cloud",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "SecurityEncryptionandDigitalSignature",
+    "id": "IR17_IF02_PGP_SAPCI_Encrypt_for_Partner_B_Dynamic",
+    "name": "IR17_IF02_PGP_SAPCI_Encrypt_for_Partner_B_Dynamic",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "SecurityEncryptionandDigitalSignature",
+    "id": "PR202_IF12_Security_Material_Export_with_PGP_Encryption",
+    "name": "PR202_IF12_Security Material Export with PGP Encryption",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "SecurityEncryptionandDigitalSignature",
+    "id": "IR17_IF06_PGP_SAPCI_Decrypt_with_Signature_Required_A",
+    "name": "IR17_IF06_PGP_SAPCI_Decrypt_with_Signature_Required_A",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "SecurityEncryptionandDigitalSignature",
+    "id": "IR17_IF07_PGP_SAPCI_Decrypt_with_Signature_Optional_A",
+    "name": "IR17_IF07_PGP_SAPCI_Decrypt_with_Signature_Optional_A",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "SecurityEncryptionandDigitalSignature",
+    "id": "IR17_IF05_PGP_SAPCI_Decrypt_with_Signature_NoneExpected",
+    "name": "IR17_IF05_PGP_SAPCI_Decrypt_with_Signature_NoneExpected",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "SecurityEncryptionandDigitalSignature",
+    "id": "IR17_IF04_PGP_SAPCI_Encrypt_and_Sign_for_Partner_B",
+    "name": "IR17_IF04_PGP_SAPCI_Encrypt_and_Sign_for_Partner_B_Dynamic",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "SecurityEncryptionandDigitalSignature",
+    "id": "IR17_IF01_PGP_SAPCI_Encrypt_for_Partner_A",
+    "name": "IR17_IF01_PGP_SAPCI_Encrypt_for_Partner_A",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "SecurityEncryptionandDigitalSignature",
+    "id": "IR17_IF03_PGP_SAPCI_Encrypt_and_Sign_for_Partner_A",
+    "name": "IR17_IF03_PGP_SAPCI_Encrypt_and_Sign_for_Partner_A",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "Asetofdifferentexercises",
+    "id": "IR18_IF00_Create_Table_Direct_SQL",
+    "name": "IR18_IF00_Create_Table_Direct_SQL",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "Asetofdifferentexercises",
+    "id": "IR18_IF02_SFTP2JDBC_Enhanced_Order_Processing",
+    "name": "IR18_IF02_SFTP2JDBC_Enhanced_Order_Processing",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "Asetofdifferentexercises",
+    "id": "IR18_IF01_HTTPS2JDBC_Data_Insertion_in2_OnPremise_SQL_Server",
+    "name": "IR18_IF01_HTTPS2JDBC_Data_Insertion_in2_OnPremise_SQL_Server",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "IntermediateTransformationsContentEnricher",
+    "id": "IR19_IF03_Get_from_DS_Hello_Set_EntryID_Content_Modifier",
+    "name": "IR19_IF03_Get_from_DS_Hello_Content_Modifier_Set_EntryID",
+    "version": "Active"
+  },
+  {
+    "package_id": "IntermediateTransformationsContentEnricher",
+    "id": "IR17_IF01_Enrich_Orders_XML_Lookup_Shippers_OData",
+    "name": "IR19_IF01_Enrich_Orders_XML_Lookup_Shippers_OData",
+    "version": "Active"
+  },
+  {
+    "package_id": "IntermediateTransformationsContentEnricher",
+    "id": "IR19_IF03_Get_from_DS_Hello_header_entry",
+    "name": "IR19_IF03_Get_from_DS_Hello_header_entry",
+    "version": "Active"
+  },
+  {
+    "package_id": "IntermediateTransformationsContentEnricher",
+    "id": "IR19_IF02_Write_to_DS_Hello",
+    "name": "IR19_IF02_Write_to_DS_Hello",
+    "version": "Active"
+  },
+  {
+    "package_id": "IntermediateTransformationsContentEnricher",
+    "id": "IR19_IF02_Write_to_DS_Hello_header_entry",
+    "name": "IR19_IF02_Write_to_DS_Hello_header_entry",
+    "version": "Active"
+  },
+  {
+    "package_id": "IntermediateTransformationsContentEnricher",
+    "id": "IR19_IF03_Get_from_DS_Hello",
+    "name": "IR19_IF03_Get_from_DS_Hello",
+    "version": "Active"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "IR20_IF03_Fetch_data_from_Google_Sheets_via_Open_Connectors",
+    "name": "IR20_IF03_Fetch data from Google Sheets via Open Connectors",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "IR20_IF02_Email_Alert_Notifications_For_SAP_CPI_Tenant",
+    "name": "IR20_IF02_Email_Alert_Notifications_For_SAP_CPI_Tenant",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "IR20_IF01_Images_Transmission_through_CPI",
+    "name": "IR20_IF01_Images_Transmission_through_CPI",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "IR20_IF04_ODataV4_Service_GET_2",
+    "name": "IR20_IF04_My_ODataV4_Service_Op_GET",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "IR20_IF06_TripPin_Odata_Service_As_REST_API",
+    "name": "IR20_IF06_My_Odata_V4_Service_As_REST_API",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "IR20_IF04_ODataV4_Service_GET",
+    "name": "IR20_IF04_Public_ODataV4_Service_GET",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "IR20_IF04_My_ODataV4_Service_Op_POST",
+    "name": "IR20_IF04_My_ODataV4_Service_Op_POST",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "Load_Football_OData_1",
+    "name": "Load_Football_OData_1",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "20ComplexProjects",
+    "id": "Load_Football_OData_2",
+    "name": "Load_Football_OData_2",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "AlbsaleSalesManagement",
+    "id": "Open_Connector_-_DB_Product_List",
+    "name": "IR21_IF04_Open Connector - DB Product List",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "AlbsaleSalesManagement",
+    "id": "Open_Connector_-_DB_User_List",
+    "name": "IR21_IF03_Open Connector - DB User List",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "AlbsaleSalesManagement",
+    "id": "Open_Connector_-_DB_Product_Query",
+    "name": "IR21_IF02_Open Connector - DB Product Query",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "AlbsaleSalesManagement",
+    "id": "Open_Connector_-_DB_Sales_Order_Creation",
+    "name": "IR21_IF01_Open Connector - DB Sales Order Creation",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "AlbsaleSalesManagement",
+    "id": "ProductListCheck_Process",
+    "name": "IR21_IF00_ProductListCheck_Process",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "ExploreAPIM",
+    "id": "IR23_IF01_Any",
+    "name": "IR23_IF02_Any",
+    "version": "Active"
+  },
+  {
+    "package_id": "ExploreAPIM",
+    "id": "IR23_IF03_Integrate_ChatGPT_with_SAP_CI_Ver_02",
+    "name": "IR23_IF04_Integrate_ChatGPT_with_SAP_CI_Ver_02",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "ExploreAPIM",
+    "id": "IR23_IF03_Integrate_ChatGPT_with_SAP_CI",
+    "name": "IR23_IF03_Integrate_ChatGPT_with_SAP_CI_Ver_01",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "ExploreAPIM",
+    "id": "IR23_IF00_Call_APIM_with_accessControl",
+    "name": "IR23_IF00_Call_APIM_with_accessControl",
+    "version": "Active"
+  },
+  {
+    "package_id": "ExploreAPIM",
+    "id": "IR23_IF01_Explore",
+    "name": "IR23_IF01_Explore",
+    "version": "Active"
+  },
+  {
+    "package_id": "ExploreAPIM",
+    "id": "IR23_iF05_Integrate_Postman_CPI_iFlow_ChatGPT",
+    "name": "IR23_IF05_Integrate_Postman_CPI_iFlow_ChatGPT",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "24BigMarketS4Migration",
+    "id": "IF_ProductMaster_Import_SQL_to_S4",
+    "name": "IF_ProductMaster_Import_SQL_to_S4",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "24BigMarketS4Migration",
+    "id": "IF_CustomerMaster_Import_SQL_to_S4",
+    "name": "IF_CustomerMaster_Import_SQL_to_S4",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "24BigMarketS4Migration",
+    "id": "IF_InventorySnapshot_SFTP_to_S4",
+    "name": "IF_InventorySnapshot_SFTP_to_S4",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "FootballOData",
+    "id": "API",
+    "name": "API",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "FootballOData",
+    "id": "Load_Football_OData_Scores2",
+    "name": "IR27_IF03_Dynamic_Process_Football_OData_Scores",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "FootballOData",
+    "id": "IR27_IF00_TripPin_Odata_Service_REST_API",
+    "name": "IR27_IF00_TripPin_Odata_Service_REST_API",
+    "version": "Active"
+  },
+  {
+    "package_id": "FootballOData",
+    "id": "Football_Service",
+    "name": "IR27_IF01_My_Football_OData_V4_Service",
+    "version": "Active"
+  },
+  {
+    "package_id": "28RO2MigrationPackage",
+    "id": "IR28_IF02_Call_Migration_Backend_API_Create_New_Run",
+    "name": "IR28_IF02_Mig_Run_Status_Poll",
+    "version": "Active"
+  },
+  {
+    "package_id": "28RO2MigrationPackage",
+    "id": "IR28_IF01_Migration_Run_Trigger",
+    "name": "IR28_IF01_Mig_Run_Trigger",
+    "version": "Active"
+  },
+  {
+    "package_id": "28RO2MigrationPackage",
+    "id": "IR28_IF03_Migration_Run_Callback_Receiver",
+    "name": "IR28_IF03_Mig_Run_Callback_Receiver",
+    "version": "Active"
+  },
+  {
+    "package_id": "28RO2MigrationPackage",
+    "id": "IR28_IF04_Migration_Run_Processor_PD",
+    "name": "IR28_IF04_Mig_Run_Processor_PD",
+    "version": "Active"
+  },
+  {
+    "package_id": "29QDKEPDataStoreQueueMiniLab",
+    "id": "IR29_IF05_JMS01_HTTP_To_JMS_Queue",
+    "name": "IR29_IF05_JMS01_HTTP_To_JMS_Queue",
+    "version": "Active"
+  },
+  {
+    "package_id": "29QDKEPDataStoreQueueMiniLab",
+    "id": "IR29_IF02_DSQ02_DataStore_To_Processor",
+    "name": "IR29_IF02_DSQ02_DataStore_To_Processor",
+    "version": "Active"
+  },
+  {
+    "package_id": "29QDKEPDataStoreQueueMiniLab",
+    "id": "IR29_IF04_DSQ04_DataStore_Error_Quarantine",
+    "name": "IR29_IF04_DSQ04_DataStore_Error_Quarantine",
+    "version": "Active"
+  },
+  {
+    "package_id": "29QDKEPDataStoreQueueMiniLab",
+    "id": "IR29_IF06_JMS02_JMS_Queue_To_Processor",
+    "name": "IR29_IF06_JMS02_JMS_Queue_To_Processor",
+    "version": "Active"
+  },
+  {
+    "package_id": "29QDKEPDataStoreQueueMiniLab",
+    "id": "IR29_IF03_DSQ03_HTTP_Poll_DataStore_Result",
+    "name": "IR29_IF03_DSQ03_HTTP_Poll_DataStore_Result",
+    "version": "Active"
+  },
+  {
+    "package_id": "29QDKEPDataStoreQueueMiniLab",
+    "id": "IR29_IF01_DSQ01_HTTP_To_DataStore_Enqueue",
+    "name": "IR29_IF01_DSQ01_HTTP_To_DataStore_Enqueue",
+    "version": "Active"
+  },
+  {
+    "package_id": "30PractisingEventMesh",
+    "id": "IR30_IF002_EventMesh_ConsumeTopics_Tp1_Tp2",
+    "name": "IR30_IF003_EventMesh_ConsumeTopics_Tp1_Tp2_Using_AMQP",
+    "version": "Active"
+  },
+  {
+    "package_id": "30PractisingEventMesh",
+    "id": "IR30_IF002_EventMesh_ConsumeTopic",
+    "name": "IR30_IF002_EventMesh_ConsumeTopic_Tp1_Using_AMQP",
+    "version": "Active"
+  },
+  {
+    "package_id": "30PractisingEventMesh",
+    "id": "IR30_IF004_EventMesh_PublishToTopics_Tp1_Tp2",
+    "name": "IR30_IF006_EventMesh_PublishToTopics_Tp2_Using_AMQP",
+    "version": "Active"
+  },
+  {
+    "package_id": "30PractisingEventMesh",
+    "id": "IR30_IF001_EventMesh_ConsumeQueue",
+    "name": "IR30_IF001_EventMesh_ConsumeQueue_Using_AMQP",
+    "version": "Active"
+  },
+  {
+    "package_id": "30PractisingEventMesh",
+    "id": "IR30_IF003_EventMesh_PublishToQueue",
+    "name": "IR30_IF004_EventMesh_PublishToQueue_Using_AMQP",
+    "version": "Active"
+  },
+  {
+    "package_id": "30PractisingEventMesh",
+    "id": "IR30_IF004_EventMesh_PublishToTopic",
+    "name": "IR30_IF005_EventMesh_PublishToTopic_Tp1_Using_AMQP",
+    "version": "Active"
+  },
+  {
+    "package_id": "30PractisingEventMesh",
+    "id": "IR30_IF007_Publish_to_Queue_Using_AEM",
+    "name": "IR30_IF007_Publish_to_Queue_Using_AEM",
+    "version": "Active"
+  },
+  {
+    "package_id": "31IntermediateAdapterIDOC",
+    "id": "IR31_IF04_Customer_Async_Processing",
+    "name": "IR31_IF04_Customer_Async_Processing",
+    "version": "Active"
+  },
+  {
+    "package_id": "31IntermediateAdapterIDOC",
+    "id": "IR31_IF01_Send_IDOC_to_A4H_FLCUSTOMER_CREATEFROMDATA",
+    "name": "IR31_IF01_Send_IDOC_to_S4H_FLCUSTOMER_CREATEFROMDATA",
+    "version": "Active"
+  },
+  {
+    "package_id": "31IntermediateAdapterIDOC",
+    "id": "IR31_IF02_Receive_IDOC_from_S4H",
+    "name": "IR31_IF02_Receive_IDOC_from_S4H",
+    "version": "Active"
+  },
+  {
+    "package_id": "31IntermediateAdapterIDOC",
+    "id": "IR31_IF06_Kafka_Sender_Receiver_Conflunet",
+    "name": "IR31_IF06_Kafka_Sender_Receiver_Conflunet",
+    "version": "Active"
+  },
+  {
+    "package_id": "31IntermediateAdapterIDOC",
+    "id": "IR31_IF03_SAP_IDoc_to_EDIFACT_s3_Outbound",
+    "name": "IR31_IF03_SAP_IDoc_to_EDIFACT_s3_Outbound",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "31IntermediateAdapterIDOC",
+    "id": "IR31_IF05_BC_SOAPUI_to_BS_GeoLocation_getIpLocation",
+    "name": "IR31_IF05_BC_SOAPUI_to_BS_GeoLocation_getIpLocation",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "32IntermediateAdapterJMS",
+    "id": "IR32_IF01_JMS_Step1_SendToJMS_Q2_Queue",
+    "name": "IR32_IF01_JMS_Step1_SendToJMS_Q2_Queue",
+    "version": "Active"
+  },
+  {
+    "package_id": "32IntermediateAdapterJMS",
+    "id": "IR32_IF02_JMS_Step2_JMSQueueToReceiver",
+    "name": "IR32_IF02_JMS_Step2_JMS_Q1_QueueToReceiver",
+    "version": "Active"
+  },
+  {
+    "package_id": "32IntermediateAdapterJMS",
+    "id": "IR32_IF01_JMS_Step1_SendToJMSQueue",
+    "name": "IR32_IF01_JMS_Step1_SendToJMS_Q1_Queue",
+    "version": "Active"
+  },
+  {
+    "package_id": "32IntermediateAdapterJMS",
+    "id": "IR32_IF03_JMS_Step2_Failed_JMSQueueToReceiver",
+    "name": "IR32_IF02_JMS_Step2_JMS_Q2_QueueToReceiver_Failed",
+    "version": "Active"
+  },
+  {
+    "package_id": "JMSPipeline",
+    "id": "JMSPipeline_03_Specific_ProcessingFlow_to_Receiver_SystemA_ProductMaster",
+    "name": "IR33_IF03_JMSPipeline_03_Specific_ProcessingFlow_to_Receiver_SystemA_ProductMaster",
+    "version": "Active"
+  },
+  {
+    "package_id": "JMSPipeline",
+    "id": "JMSPipeline_03_Specific_ProcessingFlow_to_Receiver_SystemB_ProductMaster",
+    "name": "IR33_IF04_JMSPipeline_03_Specific_ProcessingFlow_to_Receiver_SystemB_ProductMaster",
+    "version": "Active"
+  },
+  {
+    "package_id": "JMSPipeline",
+    "id": "JMSPipeline_02_Generic_InboundJMS_to_ProcessingFlow",
+    "name": "IR33_IF02_JMSPipeline_02_Generic_InboundJMS_to_ProcessingFlow",
+    "version": "Active"
+  },
+  {
+    "package_id": "JMSPipeline",
+    "id": "JMSPipeline_03_Specific_ProcessingFlow_to_Receiver_SystemC_ProductMaster",
+    "name": "IR33_IF05_JMSPipeline_03_Specific_ProcessingFlow_to_Receiver_SystemC_ProductMaster",
+    "version": "Active"
+  },
+  {
+    "package_id": "JMSPipeline",
+    "id": "JMSPipeline_01_Specific_Sender_to_InboundJMS",
+    "name": "IR33_IF01_JMSPipeline_01_Specific_Sender_to_InboundJMS",
+    "version": "Active"
+  },
+  {
+    "package_id": "JMSPipeline",
+    "id": "JMSPipeline_03_Specific_ProcessingFlow_to_Receiver_SystemX_ProductMaster",
+    "name": "IR33_IF06_JMSPipeline_03_Specific_ProcessingFlow_to_Receiver_SystemX_ProductMaster",
+    "version": "Active"
+  },
+  {
+    "package_id": "34IntermediateAdapterRFC",
+    "id": "IR34_IF02_RFC_to_S4H_PRGN_ROLE_GETLIST",
+    "name": "IR34_IF02_RFC_to_S4H_PRGN_ROLE_GETLIST",
+    "version": "Active"
+  },
+  {
+    "package_id": "34IntermediateAdapterRFC",
+    "id": "IR34_IF01_RFC_to_S4H",
+    "name": "IR34_IF01_Call_RFC_to_S4H",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "34IntermediateAdapterRFC",
+    "id": "IR34_IF03_RFC_to_S4H_BAPI_USER_CHANGE",
+    "name": "IR34_IF03_RFC_to_S4H_BAPI_USER_CHANGE",
+    "version": "Active"
+  },
+  {
+    "package_id": "34IntermediateAdapterRFC",
+    "id": "IR34_IF04_RFC_SOAP_to_A4H_PRGN_ROLE_GETLIST",
+    "name": "IR34_IF04_RFC_SOAP_to_S4H_PRGN_ROLE_GETLIST",
+    "version": "Active"
+  },
+  {
+    "package_id": "34IntermediateAdapterRFC",
+    "id": "IR34_IF05_RFC_SOAP_to_S4H_BAPI_USER_CHANGE",
+    "name": "IR34_IF05_RFC_SOAP_to_S4H_BAPI_USER_CHANGE",
+    "version": "Active"
+  },
+  {
+    "package_id": "35PracticingAMSSupportScenarios",
+    "id": "IR35_IF04_AMS_Scenario_Multiple_Receiver_Router",
+    "name": "IR35_IF04_AMS_Scenario_Multiple_Receiver_Router",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "35PracticingAMSSupportScenarios",
+    "id": "IR35_IF02_AMS_Scenario_Router",
+    "name": "IR35_IF02_AMS_Scenario_Router",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "35PracticingAMSSupportScenarios",
+    "id": "IR35_IF03_AMS_Scenario_MultipleReceiver",
+    "name": "IR35_IF03_AMS_Scenario_Multiple_Receiver",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "35PracticingAMSSupportScenarios",
+    "id": "IR35_IF01_SimpleScenario_Timer",
+    "name": "IR35_IF01_AMS_Scenario_Timer",
+    "version": "Active"
+  },
+  {
+    "package_id": "35PracticingAMSSupportScenarios",
+    "id": "IR35_IF05_AMS_Scenario_Mapping",
+    "name": "IR35_IF05_AMS_Scenario_Mapping",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "35PracticingAMSSupportScenarios",
+    "id": "IR35_IF06_AMS_Scenario_Request_Reply_Exception_Handling",
+    "name": "IR35_IF06_AMS_Scenario_Request_Reply_Exception_Handling",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "36UsingKafkaAdapterIntermediateLevel",
+    "id": "IR36_IF04_Kafka_Read_Partitions",
+    "name": "IR36_IF04_Kafka_Read_Partitions",
+    "version": "Active"
+  },
+  {
+    "package_id": "36UsingKafkaAdapterIntermediateLevel",
+    "id": "IR36_IF02_Kafka_Read",
+    "name": "IR36_IF02_Kafka_Read",
+    "version": "Active"
+  },
+  {
+    "package_id": "36UsingKafkaAdapterIntermediateLevel",
+    "id": "IR36_IF06_Kafka_Read_Partitions_2",
+    "name": "IR36_IF06_Kafka_Read_Partitions_2",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "36UsingKafkaAdapterIntermediateLevel",
+    "id": "IR36_IF05_Kafka_Read_2",
+    "name": "IR36_IF05_Kafka_Read_2",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "36UsingKafkaAdapterIntermediateLevel",
+    "id": "IR36_IF01_Kafka_Write_Partitions",
+    "name": "IR36_IF03_Kafka Write_Partitions",
+    "version": "Active"
+  },
+  {
+    "package_id": "36UsingKafkaAdapterIntermediateLevel",
+    "id": "IR36_IF01_Kafka_Write",
+    "name": "IR36_IF01_Kafka_Write",
+    "version": "Active"
+  },
+  {
+    "package_id": "AEMiFlowSample",
+    "id": "Test123123",
+    "name": "IR38_IF02_A_practical_AEM_Test",
+    "version": "Active"
+  },
+  {
+    "package_id": "AEMiFlowSample",
+    "id": "Consume_Publish_Events_AEM",
+    "name": "IR38_IF01_Consume_Publish_Events_AEM",
+    "version": "Active"
+  },
+  {
+    "package_id": "P001POCFluxys",
+    "id": "P001_IF002_Fluxys_to_GasX_GasAnalysisData",
+    "name": "IR39_IF02_Fluxys_to_GasX_GasAnalysisData",
+    "version": "Active"
+  },
+  {
+    "package_id": "P001POCFluxys",
+    "id": "P001_IF001_Fluxys_to_GasX_MeasurementData",
+    "name": "IR39_IF01_Fluxys_to_GasX_MeasurementData",
+    "version": "Active"
+  },
+  {
+    "package_id": "P001POCFluxys",
+    "id": "IR39_IF03_OGE_Alerting_IFlow_CI_EIC",
+    "name": "IR39_IF03_OGE_Alerting_IFlow_CI_EIC",
+    "version": "Active"
+  },
+  {
+    "package_id": "P001POCFluxys",
+    "id": "IR39_IF04_OGE_Generate_Test_Errors",
+    "name": "IR39_IF04_OGE_Generate_Test_Errors",
+    "version": "Active"
+  },
+  {
+    "package_id": "P001POCFluxys",
+    "id": "IR39_IF05_OGE_Update_Priority_List",
+    "name": "IR39_IF05_OGE_Update_Priority_List",
+    "version": "Active"
+  },
+  {
+    "package_id": "P001POCFluxys",
+    "id": "IR39_IF06_OGE_Alerting_IFlow_CI_V2",
+    "name": "IR39_IF06_OGE_Alerting_IFlow_CI_V2",
+    "version": "Active"
+  },
+  {
+    "package_id": "P001POCFluxys",
+    "id": "IR39_IF07_OGE_Generate_Test_Errors_V2",
+    "name": "IR39_IF07_OGE_Generate_Test_Errors_V2",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "P001POCFluxys",
+    "id": "IR39_IF08_OGE_Update_Priority_List",
+    "name": "IR39_IF08_OGE_Update_Priority_List",
+    "version": "1.0.5"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T002_TemplateSync_one_to_one_with_mapping_01",
+    "name": "IR40_IF02_TemplateSync one to one with mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T011_TemplateAsync_one_Rec_without_Mapping_01",
+    "name": "IR40_IF13_TemplateAsync one Rec without Mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T007_TemplateAsync_RCV_one_IF_without_mapping_02",
+    "name": "IR40_IF09_TemplateAsync RCV one IF without mapping 02 OBSOLET",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T006_TemplateAsync_RCV_one_IF_with_mapping_02",
+    "name": "IR40_IF08_TemplateAsync RCV one IF with mapping 02  OBSOLET",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T001_TemplateSync_one_to_one_with_mapping_01_copy",
+    "name": "IR40_IF01_TemplateSync one to one with mapping 01_obsolet",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T004_TemplateAsync_RCV_one_IF_with_mapping_01",
+    "name": "IR40_IF06_TemplateAsync RCV one IF with mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T002_TemplateSync_one_to_one_without_mapping_01",
+    "name": "IR40_IF03_TemplateSync one to one without mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T010_TemplateAsync_one_Rec_with_Mapping_01",
+    "name": "IR40_IF12_TemplateAsync one Rec with Mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T002_TemplateSync_one_to_one_without_mapping_01_copy",
+    "name": "IR40_IF04_TemplateSync one to one without mapping 01_Obsolet",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T008_TemplateAsync_RCV_many_IF_with_1_to_1_mapping_01",
+    "name": "IR40_IF10_TemplateAsync RCV many IF with 1 to 1 mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T003_TemplateAsync_SND",
+    "name": "IR40_IF05_TemplateAsync SND",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T005_TemplateAsync_RCV_one_IF_without_mapping_01",
+    "name": "IR40_IF07_TemplateAsync RCV one IF without mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T012_TemplateAsync_SND_with_Mapping_01",
+    "name": "IR40_IF14_TemplateAsync SND with Mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "P000Templates",
+    "id": "P000_T009_TemplateAsync_RCV_many_IF_with_1_to_n_mapping_01",
+    "name": "IR40_IF11_TemplateAsync RCV many IF with 1 to n mapping 01",
+    "version": "Active"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF04_Zip_Multiple_Files_Dynamically_using_Groovy",
+    "name": "IR41_PR202_IF04_Zip_Multiple_Files_Dynamically_using_Groovy",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF16_Load_PM_OData_1",
+    "name": "IR41_PR202_IF16_Load_PM_OData_1",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF10_Northwind_Orders_via_Timestamp_in_Payload_using_Variable",
+    "name": "IR41_PR202_IF10_Northwind_Orders_via_Timestamp_in_Payload_using_Variable",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF07_Base64_Embed_PDF_and_Image_in_Plain_XML",
+    "name": "IR41_PR202_IF07_Base64_Embed_PDF_and_Image_in_Plain_XML",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF09_Base64_Groovy_Mapping_Decode_Bytes_to_Property_and_Body",
+    "name": "IR41_PR202_IF09_Base64_Groovy_Mapping_Decode_Bytes_to_Property_and_Body",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF11_Northwind_Orders_via_OrderID_in_Payload_using_Variable",
+    "name": "IR41_PR202_IF11_Northwind_Orders_via_OrderID_in_Payload_using_Variable",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF05_Zip_Multiple_Files_Dynamically_using_Groovy_v2",
+    "name": "IR41_PR202_IF05_Zip_Multiple_Files_Dynamically_using_Groovy_v2",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF02_Transformation_Filter_Odata_XSLT_Join_and_Gather",
+    "name": "IR41_PR202_IF02_Transformation_Filter_Odata_XSLT_Join_and_Gather",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF01_My_Global_Variables",
+    "name": "IR41_PR202_IF01_My_Global_Variables",
+    "version": "1.0.1"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF06_Header_and_Property_Access_BeforeDuringAndAfter_Multicast",
+    "name": "IR41_PR202_IF06_Header_and Property_Access_BeforeDuringAndAfter_Multicast",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF14_AI_Augmented_Error_Handling",
+    "name": "IR41_PR202_IF14_AI_Augmented_Error_Handling",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF08_Base64_use_Groovy_Embed_PDF_and_Image_in_XML_and_JSON",
+    "name": "IR41_PR202_IF08_Base64_use_Groovy_Embed_PDF_and_Image_in_XML_and_JSON",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF03_Zip_Multiple_Files_using_Gather_with_Zip_Aggregation_Named",
+    "name": "IR41_PR202_IF03_Zip_Multiple_Files_using_Gather_with_Zip_Aggregation_Named",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF13_Test_OnPremise_SFTP_Passthrough_Source_to_Target",
+    "name": "IR41_PR202_IF13_Test_OnPremise_SFTP_Passthrough_Source_to_Target",
+    "version": "1.0.4"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF12_Enrich_Orders_XML_Lookup_Shippers_OData",
+    "name": "IR41_PR202_IF12_Enrich_Orders_XML_Lookup_Shippers_OData",
+    "version": "1.0.2"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF15_Northwind_Orders_via_Timestamp_in_Payload_using_Variable",
+    "name": "IR41_PR202_IF15_Northwind_Orders_via_Timestamp_in_Payload_using_Variable",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "41IRRCCPlayroomCollection",
+    "id": "IR41_PR202_IF17_Load_PM_OData_2",
+    "name": "IR41_PR202_IF17_Load_PM_OData_2",
+    "version": "1.0.3"
+  },
+  {
+    "package_id": "42PracticalSAPB2BEDI",
+    "id": "IR42_IF01_Hello_B2B",
+    "name": "IR42_IF01_Hello_B2B",
+    "version": "Active"
+  },
+  {
+    "package_id": "OEMSAPERPIntegrationwithWorkday",
+    "id": "Replicate_Cost_Centers_from_SAP_ERP_to_Workday",
+    "name": "Replicate Cost Centers from SAP ERP to Workday",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "OEMSAPERPIntegrationwithWorkday",
+    "id": "Replicate_Exchange_Rate_from_SAP_ERP_to_Workday",
+    "name": "Replicate Exchange Rate from SAP ERP to Workday",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "OEMSAPS4HANACloudIntegraionwithWorkday",
+    "id": "Replicate_Employee_from_Workday_to_SAP_S4HANA_Cloud",
+    "name": "Replicate Employee from Workday to SAP S4HANA Cloud",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "OEMSAPS4HANACloudIntegraionwithWorkday",
+    "id": "Replicate_Exchange_Rate_from_SAP_S4HANA_Cloud_to_Workday",
+    "name": "Replicate Exchange Rate from SAP S4HANA Cloud to Workday",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "OEMSAPS4HANACloudIntegraionwithWorkday",
+    "id": "Replicate_Cost_Centers_from_SAP_S4HANA_Cloud_to_Workday",
+    "name": "Replicate Cost Centers from SAP S4HANA Cloud to Workday",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "SAPS4HANACloudPublicEditionIntegrationwithJira",
+    "id": "Find_All_Workers_Assigned_To_WBS_Elements",
+    "name": "Find All Workers Assigned To WBS Elements",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "SAPS4HANACloudPublicEditionIntegrationwithJira",
+    "id": "Replicate_Projects_from_S4HANA_Cloud_Public_Edition_to_Jira",
+    "name": "Replicate Projects from S4HANA Cloud Public Edition to Jira",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "SAPS4HANACloudPublicEditionIntegrationwithJira",
+    "id": "Replicate_WBS_Elements_from_S4HANA_Cloud_Public_Edition_to_Jira",
+    "name": "Replicate WBS Elements from S4HANA Cloud Public Edition to Jira",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "SAPS4HANACloudPublicEditionIntegrationwithJira",
+    "id": "Replicate_Time_Records_from_Jira_to_SAP_S4HANA_Cloud_Public_Edition",
+    "name": "Replicate Time Records from Jira to SAP S4HANA Cloud Public Edition",
+    "version": "1.0.0"
+  },
+  {
+    "package_id": "SAPS4HANACloudPublicEditionIntegrationwithJira",
+    "id": "Replicate_Single_Project_Employees_from_S4HANA_Cloud_Public_Edition_to_Jira",
+    "name": "Replicate Single Project Employees from S4HANA Cloud Public Edition to Jira",
+    "version": "1.0.0"
+  }
+]

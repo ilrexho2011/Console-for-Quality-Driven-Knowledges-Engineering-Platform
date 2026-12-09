@@ -1,0 +1,15 @@
+{
+  "system": "aem",
+  "generated_at": "2026-07-17T22:51:17Z",
+  "target_dir": "inventory\\aem",
+  "counts": {
+    "queues": 5,
+    "topic_endpoints": 0
+  },
+  "files": [
+    "inventory\\aem\\queues.json",
+    "inventory\\aem\\topic_endpoints.json"
+  ],
+  "secret_handling": "credentials read from .env only; never written to inventory files",
+  "content": "metadata + configurations only (no raw artifact bytes)"
+}

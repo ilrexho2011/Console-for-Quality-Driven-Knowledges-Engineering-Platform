@@ -1,0 +1,13 @@
+{
+  "system": "s4h",
+  "generated_at": "2026-07-24T16:47:12Z",
+  "target_dir": "inventory\\s4h",
+  "counts": {
+    "objects": 3520
+  },
+  "files": [
+    "inventory\\s4h\\s4h_objects.json"
+  ],
+  "secret_handling": "credentials read from .env only; never written to inventory files",
+  "content": "metadata + configurations only (no raw artifact bytes)"
+}
