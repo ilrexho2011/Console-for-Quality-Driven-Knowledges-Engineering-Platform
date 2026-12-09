@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"SMQ2","qrfc":true,"queue_name":"ORDERS_OUT","queue_type":"inbound","rfc_status":"CPICERR","error_text":"qRFC inbound queue stuck, connection error to partner","status":"FAILED"}]}

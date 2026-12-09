@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"SMQ2","system_id":"S4D","qrfc":true,"queue_name":"ORDERS_IN","queue_type":"inbound","event_type":"backlog","backlog_level":"normal","error_text":"queue backlog within normal range"}]}

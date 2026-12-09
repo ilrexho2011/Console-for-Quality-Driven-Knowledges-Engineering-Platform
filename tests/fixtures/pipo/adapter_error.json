@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"PIPO","adapter_type":"SOAP","channel":"CC_SOAP_RECEIVER","service":"BS_CRM_PROD","interface":"SI_CustomerSync","namespace":"urn:acme:crm:customer","error_text":"adapter channel connection refused to backend"}]}

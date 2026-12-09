@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"AEM","queue":"Q.ORDERS.IN","event_type":"delivery_failure","transient":false,"redelivery_count":"10","error_text":"permanent delivery failure, max redelivery reached","status":"FAILED"}]}

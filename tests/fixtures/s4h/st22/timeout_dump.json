@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"ST22","system_id":"S4D","client":"100","dump_id":"20260618-0001","abap_program":"ZPROGRAM","exception":"TIME_OUT","error_text":"ABAP dump TIME_OUT runtime error in ZPROGRAM, time limit exceeded","status":"FAILED"}]}

@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"WE05","system_id":"S4D","idoc_status":"51","message_type":"ORDERS","basic_type":"ORDERS05","sap_object":"ORDERS05","error_text":"Inbound IDoc error status 51: application document not posted","status":"FAILED"}]}

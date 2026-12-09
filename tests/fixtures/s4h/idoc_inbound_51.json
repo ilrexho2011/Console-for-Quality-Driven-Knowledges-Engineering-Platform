@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"WE05","idoc_status":"51","sap_object":"ORDERS05","error_text":"Inbound IDoc error: application document not posted, missing customer","status":"FAILED"}]}

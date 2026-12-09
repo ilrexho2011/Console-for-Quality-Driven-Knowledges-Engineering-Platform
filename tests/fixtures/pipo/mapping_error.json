@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"PIPO","adapter_type":"FILE","channel":"CC_FILE_IN","service":"BS_FIN","interface":"SI_Invoice","namespace":"urn:acme:fin","error_text":"mapping runtime exception in message mapping MM_Invoice"}]}

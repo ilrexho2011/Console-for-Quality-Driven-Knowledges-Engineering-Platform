@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"ST22","system_id":"S4D","client":"100","dump_id":"20260618-0044","abap_program":"ZAUTH","exception":"MESSAGE_TYPE_X","error_text":"ABAP dump authorization missing object S_TCODE","status":"FAILED"}]}

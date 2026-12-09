@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"SM58","system_id":"S4D","function_module":"Z_SEND_ORDER","rfc_dest":"CPI_RFC","trfc":true,"rfc_status":"SYSFAIL","error_text":"tRFC SYSFAIL logon failure to destination CPI_RFC","status":"FAILED"}]}

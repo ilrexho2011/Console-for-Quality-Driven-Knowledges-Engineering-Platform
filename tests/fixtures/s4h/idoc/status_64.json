@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"WE05","system_id":"S4D","idoc_status":"64","message_type":"ORDERS","basic_type":"ORDERS05","sap_object":"ORDERS05","error_text":"IDoc ready to be passed to application, waiting"}]}

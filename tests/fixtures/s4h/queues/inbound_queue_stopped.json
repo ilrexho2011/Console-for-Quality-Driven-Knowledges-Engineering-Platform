@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"SMQ2","system_id":"S4D","qrfc":true,"queue_name":"ORDERS_IN","queue_type":"inbound","stuck":true,"rfc_status":"SYSFAIL","error_text":"qRFC inbound queue ORDERS_IN stopped for hours","status":"FAILED"}]}

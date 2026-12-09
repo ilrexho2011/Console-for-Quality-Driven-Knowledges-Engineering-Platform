@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"ST22","dump_id":"20260618-001","abap_program":"SAPLZFI","exception":"MESSAGE_TYPE_X","error_text":"ABAP short dump MESSAGE_TYPE_X in program SAPLZFI line 4521","status":"FAILED"}]}

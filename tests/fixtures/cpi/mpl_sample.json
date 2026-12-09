@@ -1,0 +1,56 @@
+{
+  "d": {
+    "results": [
+      {
+        "MessageGuid": "GUID-404-A",
+        "Status": "FAILED",
+        "IntegrationFlowName": "IFLOW_CUSTOMER_SYNC",
+        "LogStart": "2026-04-06T19:45:55",
+        "LogEnd": "2026-04-06T19:45:56",
+        "ErrorText": "HTTP operation failed with status 404 Not Found on receiver OData call",
+        "exception": "HTTP404"
+      },
+      {
+        "MessageGuid": "GUID-404-B",
+        "Status": "FAILED",
+        "IntegrationFlowName": "IFLOW_CUSTOMER_SYNC",
+        "LogStart": "2026-04-06T19:50:01",
+        "LogEnd": "2026-04-06T19:50:02",
+        "ErrorText": "HTTP operation failed with status 404 Not Found on receiver OData call (different guid same pattern)",
+        "exception": "HTTP404"
+      },
+      {
+        "MessageGuid": "GUID-401-A",
+        "Status": "FAILED",
+        "IntegrationFlowName": "IFLOW_ORDER_OUT",
+        "LogStart": "2026-04-08T08:12:03",
+        "LogEnd": "2026-04-08T08:12:04",
+        "ErrorText": "HTTP operation failed with status 401 Unauthorized on receiver call",
+        "exception": "HTTP401"
+      },
+      {
+        "MessageGuid": "GUID-PARSE-A",
+        "Status": "FAILED",
+        "IntegrationFlowName": "IFLOW_CUSTOMER_SYNC",
+        "LogStart": "2026-04-06T20:01:10",
+        "LogEnd": "2026-04-06T20:01:11",
+        "ErrorText": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Premature end of file",
+        "exception": "SAXParseException"
+      },
+      {
+        "MessageGuid": "GUID-OK-1",
+        "Status": "COMPLETED",
+        "IntegrationFlowName": "IFLOW_CUSTOMER_SYNC",
+        "LogStart": "2026-04-06T19:00:00",
+        "LogEnd": "2026-04-06T19:00:01"
+      },
+      {
+        "MessageGuid": "GUID-OK-2",
+        "Status": "COMPLETED",
+        "IntegrationFlowName": "IFLOW_ORDER_OUT",
+        "LogStart": "2026-04-08T07:00:00",
+        "LogEnd": "2026-04-08T07:00:01"
+      }
+    ]
+  }
+}

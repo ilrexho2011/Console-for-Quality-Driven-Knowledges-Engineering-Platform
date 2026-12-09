@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"APIM","proxy_name":"orders-api-v1","product":"gold","backend":"crm-backend","http_method":"POST","request_id":"req-aa11bb","error_text":"Backend returned HTTP 502 Bad Gateway","status":"FAILED"}]}

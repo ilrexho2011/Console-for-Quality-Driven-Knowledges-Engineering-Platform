@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"SM58","system_id":"S4D","function_module":"Z_SYNC","rfc_dest":"PARTNER","trfc":true,"transient":true,"rfc_status":"connection error","error_text":"transient connection error to PARTNER","status":"FAILED"}]}

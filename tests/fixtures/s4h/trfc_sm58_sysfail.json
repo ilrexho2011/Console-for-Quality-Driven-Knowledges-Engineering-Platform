@@ -1,0 +1,1 @@
+{"results":[{"source_platform":"S4H","tcode":"SM58","rfc_dest":"RFC_CRM_PROD","trfc":true,"rfc_status":"SYSFAIL","error_text":"tRFC unit SYSFAIL function module Z_SYNC not found","status":"FAILED"}]}
